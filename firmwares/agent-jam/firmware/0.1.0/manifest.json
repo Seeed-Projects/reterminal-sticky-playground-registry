@@ -1,0 +1,34 @@
+{
+  "name": "Agent Jam for Claude Code",
+  "version": "0.1.0",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "bootloader.bin",
+          "offset": 0,
+          "size": 22096,
+          "sha256": "768335eb059a6f0797548fe6b1f90569b45942ad4f3ee0d3147370e2552e8695"
+        },
+        {
+          "path": "partition-table.bin",
+          "offset": 32768,
+          "size": 3072,
+          "sha256": "fa2007c7d4c5c0ff14036891a562c9f298dbb7ea00253440bfe179a0cebfafa4"
+        },
+        {
+          "path": "agent-jam.bin",
+          "offset": 65536,
+          "size": 2344848,
+          "sha256": "bdf1e5cc0d715fe4cd511f91b8545c202652043edad49279a40b52d067c9e87a"
+        }
+      ]
+    }
+  ]
+}
