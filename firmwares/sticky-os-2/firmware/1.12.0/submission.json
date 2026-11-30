@@ -1,0 +1,12 @@
+{
+  "version": "1.12.0",
+  "variant": null,
+  "submitter": {
+    "name": "Ovidiu Liuta",
+    "url": "https://sticky-os.space.fast/"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "photo": "submission-preview.webp"
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "id": "sticky-os-2",
+  "name": "Sticky OS",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "other",
+  "mode": "flash",
+  "status": "stable",
+  "summary": "Open-source firmware for the reTerminal Sticky: thirteen e-paper apps, from weather and calendar to voice notes and books, in ten languages",
+  "description": "Open-source firmware for the reTerminal Sticky: thirteen e-paper apps, from weather and calendar to voice notes and books, in ten languages",
+  "author": {
+    "name": "Ovidiu Liuta",
+    "url": "https://sticky-os.space.fast/"
+  },
+  "origin": {
+    "name": "Sticky OS",
+    "url": "https://github.com/Sticky-OS/sticky-os"
+  },
+  "source": {
+    "url": "https://github.com/Sticky-OS/sticky-os",
+    "license": "MIT"
+  },
+  "support": {
+    "url": "https://github.com/Sticky-OS/sticky-os/issues"
+  },
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "For Seeed Studio reTerminal Sticky with ESP32-S3 and 32MB flash."
+  },
+  "assets": {
+    "preview": "assets/preview.webp",
+    "previewAlt": "Open-source firmware for the reTerminal Sticky: thirteen e-paper apps, from weather and calendar to voice notes and books, in ten languages"
+  },
+  "tags": [
+    "os",
+    "games",
+    "tools",
+    "uk bus schedule"
+  ],
+  "flash": {
+    "versions": [
+      {
+        "version": "1.12.0",
+        "channel": "stable",
+        "manifestPath": "firmware/1.12.0/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect reTerminal Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Installation",
+        "description": "This package is a complete merged Sticky image. Use the erase option when replacing another firmware."
+      }
+    ]
+  }
+}
