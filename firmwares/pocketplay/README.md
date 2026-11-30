@@ -11,12 +11,40 @@ Games only firmware for the Seeed reTerminal Sticky
 
 ## Package
 
-- Version: 0.7.0 (latest), from the [v0.7.0 release](https://github.com/jsrijith/pocketplay/releases/tag/v0.7.0)
-- `pocketplay-full.bin` at 0x0 (2898960 bytes)
-- SHA-256: `d5529ee4fe470f6e88abce8bf945667026c52cb03b83f4435a716b94033352ec`
+- Version: 0.12.0 (latest), from the [v0.12.0 release](https://github.com/jsrijith/pocketplay/releases/tag/v0.12.0)
+- `pocketplay-full.bin` at 0x0 (3109072 bytes)
+- SHA-256: `ab33a3df622cba84521b125e78b5e99b0903bf97140656a6992e3df1ee38fee6`
+- 0.7.0 stays available: `pocketplay-full.bin` at 0x0 (2898960 bytes)
 - 0.4.0 stays available: `pocketplay-full.bin` at 0x0 (2830592 bytes)
 
 Submitted by Srijith.
+
+## What's new since 0.7.0
+
+Thirteen new games, so the home page now holds 43:
+
+- **Board and card games:** Yacht Dice, Hearts, Checkers, Sea Battle, Reversi, Dots and Boxes and Farkle.
+- **Puzzles:** 2048, Hashi and Mine Sudoku.
+- **Party games and companions:** Secret Keeper, Karuba Tiles and Sensei Duel.
+
+Saves from 0.7.0 are kept when updating to 0.12.0.
+
+## Physical-device test record: 0.12.0
+
+Reported by the project author, Srijith. These are the author's results, not an independent maintainer retest.
+
+- Hardware: Seeed Studio reTerminal Sticky.
+- Firmware: PocketPlay 0.12.0, `pocketplay-full.bin` from the v0.12.0 release, installed at `0x0`.
+- SHA-256: `ab33a3df622cba84521b125e78b5e99b0903bf97140656a6992e3df1ee38fee6`.
+- Toolchain: ESP-IDF 5.5.5 (Arduino core 3.3.11, pioarduino platform 55.03.311), built by GitHub Actions from the tag.
+
+| Check | Author-reported result |
+| --- | --- |
+| Power-on: boots to the splash screen (`VERSION 0.12.0`), then the home page | PENDING |
+| Main workflow: open a game from the home page and play it | PENDING |
+| Touch and buttons: taps, Up/Down to page, OK to sleep and wake | PENDING |
+| Reboot and saved state: sleep, wake, the same game and position come back | PENDING |
+| USB reconnection and repeat install over the same image | PENDING |
 
 ## What's new since 0.4.0
 
@@ -61,4 +89,4 @@ Reported by the project author, Srijith, in [PR #137](https://github.com/Seeed-P
 | Reboot and saved state: sleep, wake, the same game and position come back | PASS |
 | USB reconnection and repeat install over the same image | PASS |
 
-The preview is the author's [on-device photo](https://github.com/user-attachments/assets/572403e7-b4da-47b9-a513-772b42f36474), showing the 0.4.0 splash screen and games home page.
+The preview is the author's on-device photo, showing the sleep screen and the first page of the games home page.
