@@ -40,11 +40,11 @@ Reported by the project author, Srijith. These are the author's results, not an 
 
 | Check | Author-reported result |
 | --- | --- |
-| Power-on: boots to the splash screen (`VERSION 0.12.0`), then the home page | PENDING |
-| Main workflow: open a game from the home page and play it | PENDING |
-| Touch and buttons: taps, Up/Down to page, OK to sleep and wake | PENDING |
-| Reboot and saved state: sleep, wake, the same game and position come back | PENDING |
-| USB reconnection and repeat install over the same image | PENDING |
+| Power-on: boots to the splash screen (`VERSION 0.12.0`), then the home page | PASS |
+| Main workflow: open a game from the home page and play it | PASS |
+| Touch and buttons: taps, Up/Down to page, OK to sleep and wake | PASS |
+| Reboot and saved state: sleep, wake, the same game and position come back | PASS |
+| USB reconnection and repeat install over the same image | PASS |
 
 ## What's new since 0.4.0
 
