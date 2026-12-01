@@ -45,6 +45,16 @@
   "flash": {
     "versions": [
       {
+        "version": "1.12.0",
+        "channel": "stable",
+        "variants": [
+          {
+            "id": "sticky-os",
+            "manifestPath": "firmware/1.12.0/sticky-os/manifest.json"
+          }
+        ]
+      },
+      {
         "version": "1.6.0",
         "channel": "stable",
         "manifestPath": "firmware/1.6.0/manifest.json"
@@ -58,6 +68,17 @@
       {
         "title": "Installation",
         "description": "This package is a complete merged Sticky image. Use the erase option when replacing another firmware."
+      }
+    ],
+    "variants": [
+      {
+        "id": "default",
+        "label": "Standard",
+        "description": "Original firmware package."
+      },
+      {
+        "id": "sticky-os",
+        "label": "Sticky OS"
       }
     ]
   }

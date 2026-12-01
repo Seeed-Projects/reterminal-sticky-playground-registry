@@ -1,0 +1,13 @@
+{
+  "version": "1.12.0",
+  "variant": {
+    "id": "sticky-os",
+    "label": "Sticky OS"
+  },
+  "submitter": {
+    "name": "Sticky OS"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged"
+}
