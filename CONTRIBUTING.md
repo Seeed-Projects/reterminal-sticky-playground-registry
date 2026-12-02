@@ -56,10 +56,13 @@ you prefer working in git, or when you update a design that is already listed.
 **Firmware packages and external projects have the same shortcut.** The **Submit with the form**
 button on the [Firmware page](https://www.seeedstudio.com/sticky/playground/firmware/)
 accepts a compiled `.bin` (one merged image, or separate files with offsets)
-plus the card details. Choose **External project** for a tool or installer hosted
-by its author, and complete the [external application](docs/community-external-projects.md).
+plus the card details. Choose **Existing firmware** to add one variant or version
+to a listed firmware while keeping its published card. Choose **External project**
+for a tool or installer hosted by its author, and complete the
+[external application](docs/community-external-projects.md).
 External submissions become community drafts pending maintainer review.
-Source contributions that GitHub Actions compiles still
+Source contributions that GitHub Actions compiles, official firmware, and
+firmware built from source by the Registry still
 use the manual route in [contributing-firmware.md](docs/contributing-firmware.md).
 
 This page covers everything the two kinds have in common. Read it once, then

@@ -26,10 +26,21 @@ Playground (`0x0`, `0x8000`, `0xE000`, `0x10000`). The submission service writes
 `firmware/<version>/` for you and opens the pull request. The page then shows
 the pull request link. You need no GitHub account, no git, and no JSON editor.
 
+The same form adds one variant or version to a firmware that is already listed.
+Choose **Existing firmware**, select the card, and give the variant a name, an
+optional one-line description, a version, and one package. The service keeps the
+published card, adds the package under `firmware/<version>/<variant>/`, and opens
+the pull request. Submitting the same variant name and version again adds another
+package to that open pull request. The variant name can be written in any
+language; a name that matches a published variant reuses that variant. A name
+that does not match the project author is marked for the author's review. A
+version number containing `beta`, `rc`, or `alpha` is published as beta; every
+other version is published as stable.
+
 Source contributions that GitHub Actions compiles still use the manual route
-below. Read on when you prefer to prepare the files yourself, when you update a
-firmware that is already listed, or when you want to understand exactly what
-the form produces.
+below, and so do official firmware and firmware that the Registry builds from
+source. Read on when you prefer to prepare the files yourself or when you want
+to understand exactly what the form produces.
 
 For a reviewed external tool or installer, select **External project** in the
 same form. Provide the [external application details](community-external-projects.md),
@@ -800,6 +811,13 @@ entry to paste into the version's `variants` list:
 ```bash
 npm run create:manifest -- draftling 1.0.28 --variant chinese
 ```
+
+The website form prepares this layout for one package at a time. On the
+[Firmware page](https://www.seeedstudio.com/sticky/playground/firmware/), choose
+**Existing firmware**, select the published card, and submit the variant name,
+version, and package. Use this manual layout when the form does not list the
+firmware: official firmware and firmware built from source stay on the manual
+route.
 
 ## Pull request checklist
 
