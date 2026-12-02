@@ -1,0 +1,20 @@
+{
+  "name": "EDC Book",
+  "version": "3.2.0",
+  "flashSize": "16MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "edcbook_20261130.bin",
+          "offset": 0,
+          "size": 16777216,
+          "sha256": "ba021bd295824999341a3b2433507a548a77e4e4d163bcb37b76c6c80dc6bd1e"
+        }
+      ]
+    }
+  ]
+}
