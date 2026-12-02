@@ -59,6 +59,13 @@ the Home Assistant App: <https://docs.tesserae.ink/install/server/>.
 The other changes in this range are for boards that do not share the Sticky
 build (XIAO 7.5" ePaper panel, M5Stack PaperS3).
 
+## Version 1.68.0
+
+The stable 1.68.0 package contains the four supplied binaries for reTerminal
+Sticky. The [manifest](firmware/1.68.0/manifest.json) records their flash
+offsets, sizes and SHA-256 hashes. The contributor confirmed successful testing
+on a physical reTerminal Sticky. Version 1.66.0 remains available.
+
 ## Package origin
 
 Version 1.66.0 was built by the tesserae-device-firmware GitHub Actions
