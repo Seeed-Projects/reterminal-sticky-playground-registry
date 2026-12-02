@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "id": "agent-jam",
+  "name": "Agent Jam for Claude Code",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "productivity",
+  "mode": "flash",
+  "status": "experimental",
+  "summary": "Keep an eye on Claude Code from your desk, and answer its permission requests and questions on the E-Ink display.",
+  "description": "Agent Jam turns reTerminal Sticky into a desk companion for Claude Code. It shows your Claude sessions and sub-agents as they work, your plan's usage and when it resets, and lets you answer permission requests and questions with the buttons or touch. It needs the free Agent Bridge plugin for Claude Code on a Mac, and connects over a USB-C cable or Wi-Fi. Claude's pixel mascot acts out each state, with its own 8-bit sounds on the buzzer.",
+  "author": {
+    "name": "ALXV Labs",
+    "url": "https://www.facebook.com/profile.php?id=61575196307817"
+  },
+  "origin": {
+    "name": "Agent Jam project",
+    "url": "https://github.com/alxv2016/agent-jam-sticky"
+  },
+  "source": {
+    "url": "https://github.com/alxv2016/agent-jam-sticky",
+    "license": "GPL-3.0"
+  },
+  "support": {
+    "url": "https://github.com/alxv2016/agent-jam-sticky/issues"
+  },
+  "documentationUrl": "https://github.com/alxv2016/agent-jam-sticky#readme",
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "One image for both hardware revisions, tested on V1.0 (SSD1677 panel) and V2.0 (SSD2677 panel). Needs a Mac running Claude Code with the Agent Bridge plugin."
+  },
+  "assets": {
+    "preview": "assets/preview.jpg",
+    "previewAlt": "Agent Jam's overview on reTerminal Sticky: Claude's mascot, the plan's usage and when it resets"
+  },
+  "tags": [
+    "claude-code",
+    "ai",
+    "productivity",
+    "wifi"
+  ],
+  "flash": {
+    "versions": [
+      {
+        "version": "0.1.0",
+        "channel": "experimental",
+        "manifestPath": "firmware/0.1.0/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect reTerminal Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Installation",
+        "description": "The package writes the bootloader at 0x0, the partition table at 0x8000 and the app at 0x10000 on the 32 MB device. Erase on a first install; on an update, skip the erase to keep the Wi-Fi network, the pairing and the settings."
+      },
+      {
+        "title": "Agent Bridge",
+        "description": "Inside Claude Code on your Mac, run /plugin marketplace add alxv2016/alxvlabs-agent-bridge, then /plugin install alxvlabs-agent-deck@alxvlabs. Plug in reTerminal Sticky and it connects within a few seconds; pair it on its Wi-Fi page to use it without the cable."
+      }
+    ]
+  }
+}

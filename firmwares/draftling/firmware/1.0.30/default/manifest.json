@@ -1,0 +1,40 @@
+{
+  "name": "Draftling Default",
+  "version": "1.0.30",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "bootloader.bin",
+          "offset": 0,
+          "size": 22560,
+          "sha256": "8737a6ef32136f3058c193333fb71558a049d8aa63eed829c35617cb39814a3f"
+        },
+        {
+          "path": "partition-table.bin",
+          "offset": 32768,
+          "size": 3072,
+          "sha256": "dd46f8c28cfa1d5383f756166531fd25f1d62ae55772b3f506ab6d6764aa3da3"
+        },
+        {
+          "path": "otadata.bin",
+          "offset": 53248,
+          "size": 8192,
+          "sha256": "7d2c7ac4888bfd75cd5f56e8d61f69595121183afc81556c876732fd3782c62f"
+        },
+        {
+          "path": "draftling.bin",
+          "offset": 65536,
+          "size": 2450352,
+          "sha256": "ed47b254a6f3388d71ef77fcb4dffcf0a7684f32307c0861f2f97fbb42c45dcf"
+        }
+      ]
+    }
+  ]
+}
