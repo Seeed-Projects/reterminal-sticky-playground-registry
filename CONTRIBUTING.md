@@ -56,8 +56,9 @@ you prefer working in git, or when you update a design that is already listed.
 **Firmware packages and external projects have the same shortcut.** The **Submit with the form**
 button on the [Firmware page](https://www.seeedstudio.com/sticky/playground/firmware/)
 accepts a compiled `.bin` (one merged image, or separate files with offsets)
-plus the card details. Choose **Existing firmware** to add one variant or version
-to a listed firmware while keeping its published card. Choose **External project**
+plus the card details. Choose **Existing firmware** to publish a new version or
+add a variant to a listed firmware while keeping or updating its published card.
+Choose **External project**
 for a tool or installer hosted by its author, and complete the
 [external application](docs/community-external-projects.md).
 External submissions become community drafts pending maintainer review.

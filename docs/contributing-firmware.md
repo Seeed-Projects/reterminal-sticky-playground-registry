@@ -26,16 +26,8 @@ Playground (`0x0`, `0x8000`, `0xE000`, `0x10000`). The submission service writes
 `firmware/<version>/` for you and opens the pull request. The page then shows
 the pull request link. You need no GitHub account, no git, and no JSON editor.
 
-The same form adds one variant or version to a firmware that is already listed.
-Choose **Existing firmware**, select the card, and give the variant a name, an
-optional one-line description, a version, and one package. The service keeps the
-published card, adds the package under `firmware/<version>/<variant>/`, and opens
-the pull request. Submitting the same variant name and version again adds another
-package to that open pull request. The variant name can be written in any
-language; a name that matches a published variant reuses that variant. A name
-that does not match the project author is marked for the author's review. A
-version number containing `beta`, `rc`, or `alpha` is published as beta; every
-other version is published as stable.
+The same form releases a new version or adds a multi-edition variant to a firmware that is already listed.
+Choose **Existing firmware** and select the card. For a single-package firmware, keep **Standard version update** selected, enter the new version, confirm the physical-device test, and upload the package; the service writes `firmware/<version>/manifest.json` directly to `flash.versions`. When shipping multiple editions (such as language packs), select an existing variant or add a new variant under `firmware/<version>/<variant>/`, ensuring the newest release includes the first (default) variant. While a review pull request is still open, ticking **Replace my open review submission** updates that pull request in place. Optional card updates (summary, links, tags, or replacement device photo) can also be included in the same submission. A submitter name that differs from the project author is marked for the author's review. A version number containing `beta`, `rc`, or `alpha` is published as beta; every other version is published as stable.
 
 Source contributions that GitHub Actions compiles still use the manual route
 below, and so do official firmware and firmware that the Registry builds from
@@ -803,7 +795,8 @@ variant under the version that offers it:
   `manifest.json` and `.bin` files. Its manifest `version` matches the version
   it belongs to.
 - A version may offer a subset of the variants. Every declared variant is
-  offered by at least one version.
+  offered by at least one version, and the newest community release includes the
+  first (default) variant so the flashing page opens on the latest version.
 
 Write each variant manifest with `--variant`; the command prints the package
 entry to paste into the version's `variants` list:

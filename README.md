@@ -17,8 +17,8 @@ Printable designs have a shortcut: the **Submit with the form** button on the
 collects the card text and the photo, then opens the pull request here for you.
 A GitHub account is not required to use it. The same button on the
 [Firmware page](https://www.seeedstudio.com/sticky/playground/firmware/) accepts a
-compiled package for a new firmware or one variant of a firmware that is already
-listed.
+compiled package for a new firmware, or a new version or variant of a firmware
+that is already listed.
 
 ## How publishing works
 

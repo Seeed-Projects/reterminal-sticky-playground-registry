@@ -702,12 +702,16 @@ function validateLocalFlashManifest(manifestPath, integrationDir, version, scope
 
 // Validates the variants a firmware offers, such as language packs, and returns their IDs.
 // 校验固件提供的变体（例如不同语言包），并返回全部变体 ID。
-function validateFlashVariants(value, scope) {
+function validateFlashVariants(value, scope, integration) {
   const ids = new Set();
   if (!Array.isArray(value) || value.length === 0 || value.length > MAX_FLASH_VARIANTS) {
     addError(scope, `must contain between 1 and ${MAX_FLASH_VARIANTS} variants`);
     return ids;
   }
+
+  const normalizedFirmwareName = typeof integration?.name === 'string'
+    ? integration.name.normalize('NFKC').trim().toLowerCase()
+    : '';
 
   value.forEach((entry, index) => {
     const variantScope = `${scope}[${index}]`;
@@ -718,9 +722,16 @@ function validateFlashVariants(value, scope) {
       if (ids.has(entry.id)) {
         addError(`${variantScope}.id`, `duplicates variant "${entry.id}"`);
       }
+      if (integration?.id && entry.id === integration.id) {
+        addError(`${variantScope}.id`, `duplicates the firmware id "${integration.id}"; add a version to flash.versions instead of creating a self-named variant`);
+      }
       ids.add(entry.id);
     }
-    validateString(entry.label, `${variantScope}.label`, { max: 40 });
+    if (validateString(entry.label, `${variantScope}.label`, { max: 40 })) {
+      if (normalizedFirmwareName && entry.label.normalize('NFKC').trim().toLowerCase() === normalizedFirmwareName) {
+        addError(`${variantScope}.label`, `duplicates the firmware name "${integration.name}"; add a version to flash.versions instead of creating a self-named variant`);
+      }
+    }
     if (entry.description !== undefined) {
       validateString(entry.description, `${variantScope}.description`, { max: 200 });
     }
@@ -765,7 +776,7 @@ function validateVersionVariants(value, declaredVariants, integrationDir, versio
   return ids;
 }
 
-function validateFlashMode(value, integrationDir, scope) {
+function validateFlashMode(value, integrationDir, scope, integration) {
   const allowedKeys = new Set(['versions', 'variants', 'notes']);
   if (!validateObjectKeys(value, ['versions'], allowedKeys, scope)) {
     return;
@@ -777,7 +788,7 @@ function validateFlashMode(value, integrationDir, scope) {
   }
 
   const declaredVariants = value.variants !== undefined
-    ? validateFlashVariants(value.variants, `${scope}.variants`)
+    ? validateFlashVariants(value.variants, `${scope}.variants`, integration)
     : null;
   // A version without its own variant list ships the first declared variant.
   // 没有单独列出变体的版本，视为提供第一个声明的变体。
@@ -855,6 +866,21 @@ function validateFlashMode(value, integrationDir, scope) {
         addError(`${scope}.variants[${index}].id`, `"${variant.id}" is not offered by any firmware version`);
       }
     });
+
+    const newestVersion = value.versions[0];
+    const newestOffersDefault = Boolean(
+      defaultVariant
+      && newestVersion
+      && (newestVersion.variants === undefined
+        ? newestVersion.manifestPath !== undefined
+        : Array.isArray(newestVersion.variants) && newestVersion.variants.some((entry) => entry?.id === defaultVariant)),
+    );
+    if (defaultVariant && (integration?.group === 'community' || defaultVariant === 'default') && !newestOffersDefault) {
+      addError(
+        `${scope}.versions[0]`,
+        `must include the default variant "${defaultVariant}" so the flashing page opens on the newest release`,
+      );
+    }
   }
 
   if (value.notes !== undefined) {
@@ -1032,7 +1058,7 @@ function validateFirmware(integrationDir, directoryName, seenIds) {
     validateDownloadMode(integration.download, `${scope}.download`);
   }
   if (integration.mode === 'flash' && integration.flash !== undefined) {
-    validateFlashMode(integration.flash, integrationDir, `${scope}.flash`);
+    validateFlashMode(integration.flash, integrationDir, `${scope}.flash`, integration);
   }
 }
 
