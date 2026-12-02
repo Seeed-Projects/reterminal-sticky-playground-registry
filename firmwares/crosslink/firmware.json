@@ -41,6 +41,11 @@
   "flash": {
     "versions": [
       {
+        "version": "4.4.2",
+        "channel": "stable",
+        "manifestPath": "firmware/4.4.2/manifest.json"
+      },
+      {
         "version": "1.3.0",
         "channel": "stable",
         "variants": [
