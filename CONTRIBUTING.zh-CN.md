@@ -50,7 +50,8 @@
 **只有 bin 的固件也有同一条快速通道。**
 [Firmware 页面](https://www.seeedstudio.com/sticky/playground/firmware/)
 上的 **用表单提交** 接收编译好的 `.bin`（一份合并镜像，或带偏移的多个文件）
-和卡片信息。需要 GitHub Actions 编译的源码贡献，仍走
+和卡片信息。选择 **已有固件** 可以为已上线的固件发布新版本或增加变体，并按需更新原来的卡片信息。
+需要 GitHub Actions 编译的源码贡献、官方固件，以及由 Registry 从源码构建的固件，仍走
 [contributing-firmware.zh-CN.md](docs/contributing-firmware.zh-CN.md) 里的手动流程。
 
 外部工具或安装平台在同一表单中选择「外链项目」，填写

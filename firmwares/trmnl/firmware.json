@@ -20,7 +20,7 @@
     "devices": [
       "reterminal-sticky"
     ],
-    "notes": "Version 1.8.18 is prepared for reTerminal Sticky production hardware."
+    "notes": "Version 1.8.19 was tested on a physical reTerminal Sticky by the contributor."
   },
   "assets": {
     "logo": "assets/logo.svg",
@@ -34,6 +34,11 @@
   ],
   "flash": {
     "versions": [
+      {
+        "version": "1.8.19",
+        "channel": "beta",
+        "manifestPath": "firmware/1.8.19/manifest.json"
+      },
       {
         "version": "1.8.18",
         "channel": "beta",

@@ -1,0 +1,22 @@
+{
+  "name": "TRMNL",
+  "version": "1.8.19",
+  "flashSize": "16MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "TRMNL_full_1.8.19.bin",
+          "offset": 0,
+          "size": 1728320,
+          "sha256": "bd2cc2b9a877d90250e6e39ca63d3657c9210dce65a8a0ca02546136de8f55b1"
+        }
+      ]
+    }
+  ]
+}

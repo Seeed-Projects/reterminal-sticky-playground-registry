@@ -1,7 +1,12 @@
 # CrossInk
 
-This partner entry provides CrossInk `2.0.0-rc2` for browser-based installation
-on reTerminal Sticky. It is a release candidate, listed in the beta channel.
+This partner entry provides CrossInk `2.0.0` for browser-based installation
+on reTerminal Sticky. The stable package uses four contributor-supplied BIN
+files, with offsets, sizes, and SHA-256 recorded in its
+[manifest](firmware/2.0.0/manifest.json). The contributor tested the package
+on a physical reTerminal Sticky.
+
+## Previous release candidate
 
 The contributor supplied the complete four-file package. Its Sticky application
 is byte-identical to `firmware-sticky-v2.0.0-959e3d1-RC.bin` from the official
