@@ -85,6 +85,8 @@ table, matching the re-packed upstream
 | Home | Press the top button, or swipe up from the bottom edge |
 | Back | DOWN, or swipe left-to-right |
 | Next / previous page | Swipe up / down |
+| Apps page 2 | On Apps, swipe right-to-left or press UP |
+| Claude / Codex page (AI Usage) | Swipe right-to-left or up / down, or DOWN / UP |
 | Turn a book page | Tap the right / left third, swipe up / down, or DOWN / UP |
 | Reader menu | Tap the middle of the page |
 | Tick / open a to-do | Tap / long-tap it |
@@ -103,6 +105,10 @@ table, matching the re-packed upstream
    See [AI setup](https://github.com/TaDuy2005/heysticky#ai-setup).
 5. For books, upload them on the phone page under **Reader › Books**, or copy
    them into `/books/` with the card in a computer.
+6. For AI Usage, open **Apps › AI Usage**, plug the Sticky into a Mac with a USB
+   data cable, and run the install command from the phone page
+   (**Integrations › AI Usage**) in Terminal. Tap **Pair** on the Sticky.
+   See [AI Usage setup](https://github.com/TaDuy2005/heysticky#ai-usage-setup).
 
 Wi-Fi passwords, API keys and the Bambu Lab sign-in are kept only in the
 Sticky's flash. They are never part of the firmware files. Voice recordings
