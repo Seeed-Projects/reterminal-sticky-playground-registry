@@ -1,0 +1,22 @@
+{
+  "name": "Sticky 2048",
+  "version": "2.2.0",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "pixel-sticky-v4.4.2T.bin",
+          "offset": 0,
+          "size": 16777216,
+          "sha256": "7817529179a03c9c8858f2550bbae740a07a7dbd9fa023439415acbe04ea94c3"
+        }
+      ]
+    }
+  ]
+}
