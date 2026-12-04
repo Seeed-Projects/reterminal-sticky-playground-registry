@@ -7,15 +7,16 @@
 > once from this page; after that, updates come over Wi-Fi again. Settings stay; to-dos, notes
 > and books are on the microSD card.
 
-This community entry publishes HeySticky `1.3.2` for browser-based installation
+This community entry publishes HeySticky `1.4.0` for browser-based installation
 on reTerminal Sticky.
 
 HeySticky is a personal assistant firmware. The e-paper screen is a dashboard:
 a big clock, weather from Open-Meteo, indoor temperature and humidity, and
 today's to-dos. You add things by voice (hold the top button and talk; an AI
 turns it into to-dos with deadlines or a note) or from a page on your phone.
-It also reads EPUB, TXT and Markdown books from the microSD card and shows a
-Bambu Lab printer's progress. English and Vietnamese.
+It also reads EPUB, TXT and Markdown books from the microSD card, shows a
+Bambu Lab printer's progress, and shows your Claude and Codex plan limits.
+English and Vietnamese.
 
 Project, full documentation and support:
 [TaDuy2005/heysticky](https://github.com/TaDuy2005/heysticky).
@@ -23,7 +24,7 @@ Project, full documentation and support:
 ## Package origin
 
 The four files are unchanged from the upstream
-[v1.3.2 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.3.2),
+[v1.4.0 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.4.0),
 built with the ESP32 Arduino core 3.3.12 and distributed under the upstream MIT
 license. The Reader's layout engine comes from
 [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader) (MIT);
@@ -34,7 +35,7 @@ its bundled licences are listed in the upstream `third_party/crosspoint/licenses
 | `bootloader.bin` | `0x0` | `bootloader.bin` | `6ca3000286a37da6936168f9484b54ed51b24a8c2ea8b3ffb3a77e9bb8dba645` |
 | `partition-table.bin` | `0x8000` | `partition-table.bin` | `8b6f55e8a9bb2413792a7383f5c0b93aa197c0af6c2ec3f6d2d4edba1e02a23e` |
 | `boot_app0.bin` | `0xe000` | `boot_app0.bin` | `f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0` |
-| `heysticky.bin` | `0x10000` | `heysticky.bin` | `b91964f28b850412986d0e7599b2e2b6cbeee548d788545ce6aed0f2c1baeb5f` |
+| `heysticky.bin` | `0x10000` | `heysticky.bin` | `a03c936f9c83419cff3ea2a8170fd550236f4c383f37d8e6d9c051f832aaff4d` |
 
 The partition table uses the 32 MB flash with two 8 MB OTA slots, both below
 16 MB, so later versions install over Wi-Fi from **Settings › Software Update**
@@ -63,6 +64,11 @@ table, matching the re-packed upstream
   Sticky shows the print name, state, progress, layer, time left and a picture
   of the plate, live over Bambu's cloud. Stand it on its long edge for a
   horizontal layout, or turn on **Lock rotate** in Settings.
+- **AI Usage:** your Claude and Codex plan limits as rings (5-hour and weekly
+  windows, when each resets), read by HeySticky Helper on a Mac with Claude Code
+  or Codex signed in. Readings come over the USB cable, or over Wi-Fi when you
+  turn that on; pairing runs over the cable only and no sign-in token leaves the
+  Mac. Install the helper with the command on the phone page (macOS only for now).
 - **Phone pages:** name, city, Wi-Fi, fonts, AI keys, To-do / Notes editing, and
   Reader (upload or delete books and `.cpfont` fonts). Served on the Sticky's own
   hotspot (`192.168.4.1`), or on your home Wi-Fi after a warning.
@@ -79,6 +85,8 @@ table, matching the re-packed upstream
 | Home | Press the top button, or swipe up from the bottom edge |
 | Back | DOWN, or swipe left-to-right |
 | Next / previous page | Swipe up / down |
+| Apps page 2 | On Apps, swipe right-to-left or press UP |
+| Claude / Codex page (AI Usage) | Swipe right-to-left or up / down, or DOWN / UP |
 | Turn a book page | Tap the right / left third, swipe up / down, or DOWN / UP |
 | Reader menu | Tap the middle of the page |
 | Tick / open a to-do | Tap / long-tap it |
@@ -97,22 +105,29 @@ table, matching the re-packed upstream
    See [AI setup](https://github.com/TaDuy2005/heysticky#ai-setup).
 5. For books, upload them on the phone page under **Reader › Books**, or copy
    them into `/books/` with the card in a computer.
+6. For AI Usage, open **Apps › AI Usage**, plug the Sticky into a Mac with a USB
+   data cable, and run the install command from the phone page
+   (**Integrations › AI Usage**) in Terminal. Tap **Pair** on the Sticky.
+   See [AI Usage setup](https://github.com/TaDuy2005/heysticky#ai-usage-setup).
 
 Wi-Fi passwords, API keys and the Bambu Lab sign-in are kept only in the
 Sticky's flash. They are never part of the firmware files. Voice recordings
 and their text are sent over HTTPS to the AI services you choose; with Bambu
 Lab Monitor on, the Sticky connects to Bambu's cloud for the print status.
+AI Usage talks only to the paired Mac: over the cable, or over TLS pinned to
+the helper's certificate on your local network.
 
 ## Hardware test
 
 | | |
 |---|---|
 | Device | reTerminal Sticky (ESP32-S3R8, 8 MB PSRAM, 32 MB flash, 3.97" e-paper, GT911 touch) |
-| Firmware | HeySticky 1.3.2 |
+| Firmware | HeySticky 1.4.0 |
 | Installation | esptool, the four files above at their offsets |
 | Result | See the pull request |
 
-Upstream device tests for v1.0.0 – v1.3.2 (first boot, Home, To-do, Notes,
+Upstream device tests for v1.0.0 – v1.4.0 (first boot, Home, To-do, Notes,
 Reader, languages, sleep and power, over-the-air update, AI voice, phone pages,
-Report a bug, Bambu Lab Monitor, crash log) passed; Bambu Lab sign-in with
+Report a bug, Bambu Lab Monitor, crash log, AI Usage over the cable and over
+Wi-Fi) passed; Bambu Lab sign-in with
 two-step verification is not tested yet; the record is in the upstream repository history.

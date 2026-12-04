@@ -7,8 +7,8 @@
   "category": "productivity",
   "mode": "flash",
   "status": "beta",
-  "summary": "Personal assistant dashboard and e-reader: clock, weather, to-dos and notes you add by voice, and EPUB books, in English and Vietnamese.",
-  "description": "HeySticky turns Sticky into an e-paper home dashboard with a big clock, Open-Meteo weather, indoor temperature and humidity, and today's to-dos. Hold the top button and talk: an AI turns what you say into to-dos with deadlines or a note, using your own OpenAI-compatible API key (OpenRouter by default). It also reads EPUB, TXT and Markdown books from the microSD card and shows a Bambu Lab printer's progress. To-dos, notes and books live on the card, and a phone page on the Sticky lets you set up Wi-Fi, edit to-dos and notes, and upload books and fonts. Updates install over Wi-Fi from GitHub Releases.",
+  "summary": "E-paper assistant: clock, weather, voice to-dos and notes, EPUB books, Bambu Lab prints and Claude/Codex limits. English and Vietnamese.",
+  "description": "HeySticky turns Sticky into an e-paper home dashboard with a big clock, Open-Meteo weather, indoor temperature and humidity, and today's to-dos. Hold the top button and talk: an AI turns what you say into to-dos with deadlines or a note, using your own OpenAI-compatible API key (OpenRouter by default). It also reads EPUB, TXT and Markdown books, shows a Bambu Lab printer's progress, and shows your Claude and Codex limits read by a helper on your Mac. To-dos, notes and books live on the card, and a phone page on the Sticky lets you set up Wi-Fi, edit to-dos and notes, and upload books and fonts. Updates install over Wi-Fi from GitHub Releases.",
   "author": {
     "name": "Duy Ta",
     "url": "https://github.com/TaDuy2005"
@@ -45,6 +45,11 @@
   ],
   "flash": {
     "versions": [
+      {
+        "version": "1.4.0",
+        "channel": "beta",
+        "manifestPath": "firmware/1.4.0/manifest.json"
+      },
       {
         "version": "1.3.2",
         "channel": "beta",
