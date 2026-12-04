@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "variant": null,
+  "submitter": {
+    "name": "Lukilyy"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "deviceTested": true,
+  "photo": "submission-preview.png"
+}
