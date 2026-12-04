@@ -6,9 +6,9 @@
   "catalogSection": "community",
   "category": "productivity",
   "mode": "flash",
-  "status": "beta",
-  "summary": "An EPUB reader, notes you pin to the e-paper, six games and everyday tools.",
-  "description": "Toybox turns the reTerminal Sticky into a small e-paper playground: an EPUB reader that keeps your place on the card, notes you write from your phone and pin to the screen so they survive the power going off, six games chosen because they suit a display that redraws in a fifth of a second, and the everyday tools -- coin, dice, timer, picker, flashcards, recipes. It reads fonts and reading positions in CrossInk and CrossPoint\u2019s own formats, so a card carries its books, its places and its typefaces between firmwares, and illustrations draw straight out of an optimised EPUB. English, Thai, Chinese, Japanese, Korean and Vietnamese.",
+  "status": "stable",
+  "summary": "Read, play, plan and pin notes on e-paper. EPUBs with Readest and KOReader sync, games, everyday tools, and updates over Wi-Fi.",
+  "description": "Toybox is free firmware that makes the reTerminal Sticky a calm e-paper companion: no feeds, no endless scrolling. Read EPUBs, with every picture prepared on the Sticky itself and your progress and highlights kept in step with Readest or KOReader. Write a note on your phone and pin it, so it stays on the screen with the power off. Pick a game: Wordle, Sudoku, Mines, Four in a Row, Blackjack, Memory and more. Keep a calendar, cook a recipe step by step with timers, study flashcards, or check the room's climate and another city's clock. Home shows the time, today's events and your reading streak. Setup takes a minute on first boot, and new versions arrive over Wi-Fi with your books, notes and settings kept. In English, Thai, Chinese, Japanese, Korean and Vietnamese.",
   "author": {
     "name": "z4b333",
     "url": "https://github.com/z4b333"
@@ -29,25 +29,26 @@
     "devices": [
       "reterminal-sticky"
     ],
-    "notes": "Tested on reTerminal Sticky production hardware. Needs a FAT32 microSD card for books, pictures and recipes; notes, settings and reading positions work without one."
+    "notes": "Tested on reTerminal Sticky production hardware; drives both the SSD1677 and SSD2677 panels. Needs a FAT32 microSD card for books, pictures and recipes; notes, settings and reading positions work without one. Updates over Wi-Fi and reading sync need a home Wi-Fi."
   },
   "assets": {
     "preview": "assets/preview.jpg",
-    "previewAlt": "Toybox running on a reTerminal Sticky, showing the Utility drawer: coin, dice, random, picker, timer and recipes"
+    "previewAlt": "Toybox 2.0 on a reTerminal Sticky, showing the Play drawer: Wordle, Mines, 2048, XO, Ships, Sudoku, Four in a row, Blackjack and Higher lower"
   },
   "tags": [
     "ereader",
     "notes",
     "games",
     "epaper",
-    "offline"
+    "readest",
+    "koreader"
   ],
   "flash": {
     "versions": [
       {
-        "version": "1.4.4",
-        "channel": "beta",
-        "manifestPath": "firmware/1.4.4/manifest.json"
+        "version": "2.0.1",
+        "channel": "stable",
+        "manifestPath": "firmware/2.0.1/manifest.json"
       }
     ],
     "notes": [
@@ -57,11 +58,15 @@
       },
       {
         "title": "Installation",
-        "description": "The package writes the bootloader, partition table, OTA data block and application. Leave the erase-device box unchecked: unchecked, notes, settings and saved reading positions survive a reinstall."
+        "description": "The package writes the bootloader, partition table, OTA data block, application and the built-in Chinese, Japanese and Korean font. Leave the erase-device box unchecked: unchecked, settings, notes and saves survive a reinstall, including one over Toybox 1.x. Erasing clears only the Sticky's own memory; the SD card, with its books and reading places, is never touched."
       },
       {
         "title": "First boot",
-        "description": "Hold either side button while it powers on to reach the service screen, which reports the buses and can correct the screen or touch orientation."
+        "description": "A short setup walks through language, font, Home, home Wi-Fi and clock, weather location and reading sync; every step can be skipped and changed later in Settings. Hold either side button while it powers on to reach the service screen."
+      },
+      {
+        "title": "Later updates",
+        "description": "With a home Wi-Fi saved, new versions install from the Sticky itself: Settings > DEVICE > Update & about > CHECK FOR UPDATE. A version that cannot start goes back to the previous one by itself."
       },
       {
         "title": "Storage",
