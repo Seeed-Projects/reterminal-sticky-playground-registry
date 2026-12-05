@@ -6,7 +6,7 @@
   "catalogSection": "community",
   "category": "ereader",
   "mode": "flash",
-  "status": "experimental",
+  "status": "beta",
   "summary": "CrossNext 2.1.0 for Sticky, with a Home Assistant app, downloadable apps, key sounds and quick settings you can choose.",
   "description": "Sticky CrossNext is CrossNext 2.1.0 built for reTerminal Sticky: the EPUB and XTC reader, library, reading statistics, BookOrbit sync, study tools, apps and games. It adds a Home Assistant app that turns lights and switches on and off over your home Wi-Fi, apps you download from its catalog with Get apps, key sounds, and quick settings you can choose. A microSD card holds books and app data. Reading works offline, and Home Assistant, BookOrbit and Get apps need Wi-Fi.",
   "author": {
@@ -39,7 +39,7 @@
     "versions": [
       {
         "version": "1.0.0",
-        "channel": "experimental",
+        "channel": "beta",
         "manifestPath": "firmware/1.0.0/manifest.json"
       }
     ],
