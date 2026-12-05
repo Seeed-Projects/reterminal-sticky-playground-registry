@@ -1,6 +1,6 @@
 {
-  "name": "Draftling Korean",
-  "version": "1.0.30",
+  "name": "Draftling Japanese, Korean, Vietnamese",
+  "version": "1.0.34",
   "flashSize": "32MB",
   "flashMode": "dio",
   "flashFreq": "80m",
@@ -13,8 +13,8 @@
         {
           "path": "bootloader.bin",
           "offset": 0,
-          "size": 22560,
-          "sha256": "1555daccde77d7fdbb33842437f4503f61e280d97cc661c06f9f98889d894ae0"
+          "size": 22096,
+          "sha256": "92982836c221f1d5ecb2046ae5228a567f5936e9c0c5566278e9bd58b4d092d6"
         },
         {
           "path": "partition-table.bin",
@@ -31,8 +31,8 @@
         {
           "path": "draftling.bin",
           "offset": 65536,
-          "size": 3150864,
-          "sha256": "2ec4f5e98a031f5398d759f74a87a15bac0b035b610dda562555fe3186d6dd46"
+          "size": 5314656,
+          "sha256": "2f4f94a18a973600f0ec2efc4b2235948e3a92e7d260403b93ff2f5a48030ad1"
         }
       ]
     }
