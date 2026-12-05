@@ -1,0 +1,22 @@
+{
+  "name": "Matcha Reader",
+  "version": "2.0.0",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "matcha-reader-sticky-2.0.0.bin",
+          "offset": 0,
+          "size": 5698512,
+          "sha256": "ba57c6f78eae30ede56c815c76d644d3d382c6884f29ec5dbb3de1c69bd0bf64"
+        }
+      ]
+    }
+  ]
+}
