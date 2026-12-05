@@ -42,6 +42,7 @@ The source license is MIT. The included LICENSE preserves the upstream notices. 
 - Installation: the submitted factory image written at `0x0` with esptool over USB, with the written data verified. Before that, the application image from the same build was installed with **Settings > System > Update firmware**.
 - [x] Power-on and first boot.
 - [x] Main workflow.
+- [x] Touch and physical buttons.
 - [x] Reset over USB, booting back to Home.
 - [ ] Reboot with reading position preserved.
 - [ ] Repeated installation of the exact submitted factory image.
