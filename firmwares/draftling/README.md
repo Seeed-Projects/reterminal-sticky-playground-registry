@@ -103,4 +103,6 @@ More hardware details are in the upstream
 - Firmware version: 1.0.34, Default, Chinese, JKV, and Indic variants
 - Package: the four parts listed above for each variant, at the offsets in
   its `manifest.json`
-- Result: TODO: fill in after testing the variants on the device.
+- Result: passed for all four variants: first boot, Bluetooth keyboard
+  editing, touch and hardware buttons, reboot with saved state, USB
+  reconnection, and repeated installation.
