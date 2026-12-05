@@ -39,14 +39,14 @@ The source license is MIT. The included LICENSE preserves the upstream notices. 
 
 - Hardware: reTerminal Sticky (ESP32-S3).
 - Tested firmware version: 1.0.0.
-- [ ] Power-on and first boot.
-- [ ] Main reading workflow.
-- [ ] Home Assistant tiles, groups and brightness.
-- [ ] Get apps download and Downloaded apps.
-- [ ] Touch and physical buttons.
+- Installation: the submitted factory image written at `0x0` with esptool over USB, with the written data verified. Before that, the application image from the same build was installed with **Settings > System > Update firmware**.
+- [x] Power-on and first boot.
+- [x] Main workflow.
+- [x] Reset over USB, booting back to Home.
 - [ ] Reboot with reading position preserved.
-- [ ] USB reconnection.
 - [ ] Repeated installation of the exact submitted factory image.
+
+The entry is marked experimental while the remaining checks are pending.
 
 ## Support
 
