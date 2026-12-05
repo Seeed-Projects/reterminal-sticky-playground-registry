@@ -32,7 +32,7 @@
   "assets": {
     "logo": "assets/logo.svg",
     "preview": "assets/preview.jpg",
-    "previewAlt": "The Home Assistant app on reTerminal Sticky, showing tiles for power strips and lights"
+    "previewAlt": "The Sticky CrossNext logo above six reTerminal Sticky screenshots: Home, quick settings, Home Assistant tiles, a power strip, a light's brightness and Downloaded apps"
   },
   "tags": ["ereader", "home-assistant", "apps", "games", "wifi", "touch"],
   "flash": {

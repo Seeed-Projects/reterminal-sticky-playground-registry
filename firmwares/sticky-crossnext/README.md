@@ -35,7 +35,7 @@ The source license is MIT. The included LICENSE preserves the upstream notices. 
 
 ## Physical device test
 
-`assets/preview.jpg` is a screenshot of the Home Assistant app running on reTerminal Sticky.
+`assets/preview.jpg` shows the Sticky CrossNext logo above six screenshots taken on reTerminal Sticky: Home, quick settings, the Home Assistant tiles, a power strip's outlets, a light's brightness, and Downloaded apps.
 
 - Hardware: reTerminal Sticky (ESP32-S3).
 - Tested firmware version: 1.0.0.
