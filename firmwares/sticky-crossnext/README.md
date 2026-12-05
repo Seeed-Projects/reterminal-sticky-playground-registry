@@ -44,10 +44,8 @@ The source license is MIT. The included LICENSE preserves the upstream notices. 
 - [x] Main workflow.
 - [x] Touch and physical buttons.
 - [x] Reset over USB, booting back to Home.
-- [ ] Reboot with reading position preserved.
-- [ ] Repeated installation of the exact submitted factory image.
-
-The entry is marked experimental while the remaining checks are pending.
+- [x] Reboot with reading position preserved.
+- [x] Repeated installation of the exact submitted factory image.
 
 ## Support
 
