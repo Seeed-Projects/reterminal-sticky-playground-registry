@@ -8,7 +8,7 @@
   "mode": "flash",
   "status": "experimental",
   "summary": "An EPUB reader with Vietnamese, English and Spanish menus, study tools, games, and saved book highlights on the sleep screen.",
-  "description": "CrossNext for Sticky adapts CrossNext to reTerminal Sticky with EPUB, TXT, Markdown and XTC/XTCH reading, flashcards, vocabulary tools, a virtual pet and games. Version 2.0.5 adds an integrated App Store with 23 newly ported puzzle & adventure games styled to CrossNext CDS, upgraded EPUB reader, BLE remote support, and automatic runtime display revision detection. A microSD card holds books and application data. Basic reading works offline; optional online integrations require Wi-Fi and their respective services.",
+  "description": "CrossNext for Sticky adapts CrossNext to reTerminal Sticky with EPUB, TXT, Markdown and XTC/XTCH reading, flashcards, vocabulary tools, a virtual pet and games. Version 2.1.1 adds BookOrbit automatic sleep/wake reading sync and remote catalog, inline dictionary popups on the reading page, redesigned Quotes and per-book stats reset, 22pt vector font and faster missing-cover grid, plus Sticky improvements including an App Store with 22 apps and 54 StarDict dictionaries, SHT40 climate overlays, Power Off wallpapers, SSD2677 anti-ghosting, MicroNotes BLE, and automatic runtime display revision detection. A microSD card holds books and application data. Basic reading works offline; optional online integrations require Wi-Fi and their respective services.",
   "author": {
     "name": "Loi Tran (loitq07)",
     "url": "https://github.com/loitq07"
@@ -18,7 +18,7 @@
     "url": "https://github.com/loitq07/CrossNext-for-Sticky"
   },
   "source": {
-    "url": "https://github.com/loitq07/CrossNext-for-Sticky/tree/dd25797c5cd20e1ab6d9b0855457cdac13998575",
+    "url": "https://github.com/loitq07/CrossNext-for-Sticky/tree/2c64f7193cca4f19beb162d1a054001b67b5e63d",
     "license": "MIT"
   },
   "support": {
@@ -27,7 +27,7 @@
   "documentationUrl": "https://github.com/loitq07/CrossNext-for-Sticky#readme",
   "compatibility": {
     "devices": ["reterminal-sticky"],
-    "notes": "Targets reTerminal Sticky (ESP32-S3, SSD1677/SSD2677 display, GT911 touch). Insert a FAT32 microSD card for books and application data. Version 2.0.5 includes automatic runtime display detection for both screen revisions. Tested on physical hardware: reading, touch/buttons, reboot with reading position preserved, and USB reconnection."
+    "notes": "Targets reTerminal Sticky (ESP32-S3, SSD1677/SSD2677, GT911 touch). Requires a FAT32 microSD card for books and app data. Auto-detects both screen revisions at runtime. v2.1.1 built via gh_release_sticky with 119/119 App Store modules published; v2.1.1 device testing is pending (v2.0.5 tested on hardware)."
   },
   "assets": {
     "logo": "assets/logo.svg",
@@ -37,6 +37,11 @@
   "tags": ["ereader", "vietnamese", "flashcards", "games", "highlights", "offline"],
   "flash": {
     "versions": [
+      {
+        "version": "2.1.1",
+        "channel": "experimental",
+        "manifestPath": "firmware/2.1.1/manifest.json"
+      },
       {
         "version": "2.0.5",
         "channel": "experimental",
