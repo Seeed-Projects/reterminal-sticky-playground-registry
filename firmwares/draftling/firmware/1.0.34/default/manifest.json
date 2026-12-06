@@ -1,6 +1,6 @@
 {
-  "name": "Draftling Chinese",
-  "version": "1.0.30",
+  "name": "Draftling Default",
+  "version": "1.0.34",
   "flashSize": "32MB",
   "flashMode": "dio",
   "flashFreq": "80m",
@@ -13,8 +13,8 @@
         {
           "path": "bootloader.bin",
           "offset": 0,
-          "size": 22560,
-          "sha256": "94311a97dd3ccc8a891d33b5e3d5f38979f729e52e9468d3cf5b2336ae04a298"
+          "size": 22096,
+          "sha256": "9ace46978c3b0d5de6ecc47a8c4519415cf029fb9763223882cb28c5819ca74a"
         },
         {
           "path": "partition-table.bin",
@@ -31,8 +31,8 @@
         {
           "path": "draftling.bin",
           "offset": 65536,
-          "size": 3967328,
-          "sha256": "67fc7e416bfdb7832cd0c8fe9f008fc8dea487d911fb5c40aa4e8ce60323fef7"
+          "size": 2828848,
+          "sha256": "7715c5ce17839a0284e26e7a2ced40188b5c26d8fc84cb5cf84f51cd6d719723"
         }
       ]
     }

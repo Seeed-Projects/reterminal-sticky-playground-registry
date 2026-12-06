@@ -1,6 +1,6 @@
 {
-  "name": "Draftling Japanese",
-  "version": "1.0.30",
+  "name": "Draftling Indic",
+  "version": "1.0.34",
   "flashSize": "32MB",
   "flashMode": "dio",
   "flashFreq": "80m",
@@ -13,8 +13,8 @@
         {
           "path": "bootloader.bin",
           "offset": 0,
-          "size": 22560,
-          "sha256": "94311a97dd3ccc8a891d33b5e3d5f38979f729e52e9468d3cf5b2336ae04a298"
+          "size": 22096,
+          "sha256": "9ace46978c3b0d5de6ecc47a8c4519415cf029fb9763223882cb28c5819ca74a"
         },
         {
           "path": "partition-table.bin",
@@ -31,8 +31,8 @@
         {
           "path": "draftling.bin",
           "offset": 65536,
-          "size": 4259664,
-          "sha256": "d34dcecfb0ef89e00ec1e1b4c034b5618ec23ff1d833b3912bbd834800cab7ce"
+          "size": 5081424,
+          "sha256": "dd1c8f6ad2360685e4053725b2d1057c63c98e13510088ac318655f1939d73bd"
         }
       ]
     }
