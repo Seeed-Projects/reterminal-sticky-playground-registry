@@ -1,0 +1,22 @@
+{
+  "name": "PocketPlay",
+  "version": "0.15.0",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "pocketplay-full.bin",
+          "offset": 0,
+          "size": 3216480,
+          "sha256": "30fd7bf99a647b7a8be059469107ce6bfcb6ba4d1e738ebd0e6f645be0f1a8cb"
+        }
+      ]
+    }
+  ]
+}
