@@ -32,7 +32,7 @@
   },
   "assets": {
     "preview": "assets/preview.jpg",
-    "previewAlt": "PocketPlay running on reTerminal Sticky, showing the sleep screen and the first page of the games home page."
+    "previewAlt": "PocketPlay 0.15.0 running on reTerminal Sticky, showing the last page of the games home page and the About screen."
   },
   "tags": [
     "games",
@@ -41,6 +41,11 @@
   ],
   "flash": {
     "versions": [
+      {
+        "version": "0.15.0",
+        "channel": "stable",
+        "manifestPath": "firmware/0.15.0/manifest.json"
+      },
       {
         "version": "0.12.0",
         "channel": "stable",

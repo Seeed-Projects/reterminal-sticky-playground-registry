@@ -11,13 +11,48 @@ Games only firmware for the Seeed reTerminal Sticky
 
 ## Package
 
-- Version: 0.12.0 (latest), from the [v0.12.0 release](https://github.com/jsrijith/pocketplay/releases/tag/v0.12.0)
-- `pocketplay-full.bin` at 0x0 (3109072 bytes)
-- SHA-256: `ab33a3df622cba84521b125e78b5e99b0903bf97140656a6992e3df1ee38fee6`
+- Version: 0.15.0 (latest), from the [v0.15.0 release](https://github.com/jsrijith/pocketplay/releases/tag/v0.15.0)
+- `pocketplay-full.bin` at 0x0 (3216480 bytes)
+- SHA-256: `30fd7bf99a647b7a8be059469107ce6bfcb6ba4d1e738ebd0e6f645be0f1a8cb`
+- 0.12.0 stays available: `pocketplay-full.bin` at 0x0 (3109072 bytes)
 - 0.7.0 stays available: `pocketplay-full.bin` at 0x0 (2898960 bytes)
 - 0.4.0 stays available: `pocketplay-full.bin` at 0x0 (2830592 bytes)
 
 Submitted by Srijith.
+
+## What's new since 0.12.0
+
+Seven new games, so the home page now holds 50:
+
+- **Board games:** Four Queens, two players lining up four queens on a 5x5 board, on one Sticky or against a second one nearby.
+- **Puzzles:** Shikaku, Akari, Slitherlink, Knight's Tour and Code Breaker.
+- **Companions:** Settler Dice, six resource dice with a build table for the CATAN Dice Game.
+
+And for games already listed:
+
+- **Play nearby against a second Sticky** in Farkle and Knucklebones.
+- **Polyomino Panic:** a second-chance card (`SC`), and `DECK` to see every shape in the deck.
+- **PocketBGG:** log plays at the table, offline, and upload them to BoardGameGeek later.
+- **Reversi:** scores drawn smaller, so a two-digit score no longer runs into the name.
+
+Saves from 0.12.0 are kept when updating to 0.15.0.
+
+## Physical-device test record: 0.15.0
+
+Reported by the project author, Srijith. These are the author's results, not an independent maintainer retest.
+
+- Hardware: Seeed Studio reTerminal Sticky.
+- Firmware: PocketPlay 0.15.0, `pocketplay-full.bin` from the v0.15.0 release, installed at `0x0`.
+- SHA-256: `30fd7bf99a647b7a8be059469107ce6bfcb6ba4d1e738ebd0e6f645be0f1a8cb`.
+- Toolchain: ESP-IDF 5.5.5 (Arduino core 3.3.11, pioarduino platform 55.03.311), built by GitHub Actions from the tag.
+
+| Check | Author-reported result |
+| --- | --- |
+| Power-on: boots to the splash screen (`VERSION 0.15.0`), then the home page | PASS |
+| Main workflow: open a game from the home page and play it | PASS |
+| Touch and buttons: taps, Up/Down to page, OK to sleep and wake | PASS |
+| Reboot and saved state: sleep, wake, the same game and position come back | PASS |
+| USB reconnection and repeat install over the same image | PASS |
 
 ## What's new since 0.7.0
 
@@ -89,4 +124,4 @@ Reported by the project author, Srijith, in [PR #137](https://github.com/Seeed-P
 | Reboot and saved state: sleep, wake, the same game and position come back | PASS |
 | USB reconnection and repeat install over the same image | PASS |
 
-The preview is the author's on-device photo, showing the sleep screen and the first page of the games home page.
+The preview is the author's on-device photo of 0.15.0, showing the last page of the games home page and the About screen.
