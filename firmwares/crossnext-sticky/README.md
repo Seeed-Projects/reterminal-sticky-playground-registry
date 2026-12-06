@@ -2,22 +2,26 @@
 
 CrossNext adapted for Seeed reTerminal Sticky, with English, Spanish and
 Vietnamese menus. This is a firmware-only community contribution using the
-v2.0.5 release built on CrossNext 2.0 foundation, with an integrated App Store,
-23 newly ported Pocket Play games styled to CrossNext CDS, BLE remotes, and
-automatic display controller detection for both screen revisions.
+v2.1.1 release built on CrossNext 2.1.0, featuring BookOrbit sleep/wake sync,
+inline dictionary lookup popups, an integrated App Store (22 apps, 28 games,
+54 StarDict dictionaries), SHT40 climate overlays, Power Off wallpapers,
+SSD2677 anti-ghosting, and automatic display controller detection for both
+screen revisions.
 The source remains in the maintained upstream repository.
 
 ## Features
 
-- Read EPUB, TXT, Markdown and XTC/XTCH books with bookmarks, chapter reuse, and saved passages.
-- New reading typography option: dotted line guides (ruled-paper look) to follow lines effortlessly.
-- Integrated App Store with native modules: games, productivity apps, language packs, and card resources.
-- 23 newly ported puzzle & adventure games from Pocket Play (Sokoban, Zork, Suguru, Queens, D&Diagrams...) styled with native CrossNext headers, live battery/clock, and rounded controls.
-- Bluetooth LE remote pairing: map short/long presses to page turns or reader shortcuts.
+- Read EPUB, TXT, Markdown and XTC/XTCH books with bookmarks, chapter reuse, 22 pt vector font, dotted line guides, and saved passages.
+- **BookOrbit (`2.1.0`)**: automatic sleep/wake reading progress sync with sleep-screen preview and remote catalog downloads.
+- **Inline dictionary popup**: compact definitions directly over the reading page with chained lookups and StarDict offline dictionaries.
+- **Redesigned Quotes & Library tools**: revamped Quotes reader/sleep highlights and per-book statistics reset.
+- Integrated App Store with native modules: 22 utility apps, 28 CrossDesign-styled games, 54 StarDict dictionaries, language packs, and card resources.
+- Bluetooth LE remote & keyboard support (`MicroNotes` BLE writerdeck, BLE page turner pairing, Home button timing gestures).
+- SHT40 climate sensor readings on Clock, Sleep screens, and Quick Settings, plus Power Off custom wallpaper support.
 - Display saved book highlights on the sleep screen with customizable font and alignment.
   The optional rotation interval is 1–240 minutes; 0 disables scheduled changes.
-- Automatic runtime detection and support for both screen controller revisions (SSD1677 & SSD2677).
-- Use basic reading offline. Wi-Fi is used only for OTA updates, App Store downloads, and chosen online integrations.
+- Automatic runtime detection and support for both screen controller revisions (SSD1677 & SSD2677) with idle panel power-off and anti-ghosting refresh improvements.
+- Use basic reading offline. Wi-Fi is used only for OTA updates, App Store downloads, BookOrbit sync, and chosen online integrations.
 
 ## Setup and controls
 
@@ -40,12 +44,12 @@ quality and sleep current still need verification.
 
 ## Package origin
 
-- Release: [v2.0.5](https://github.com/loitq07/CrossNext-for-Sticky/releases/tag/v2.0.5).
-- Source reference: `dd25797c5cd20e1ab6d9b0855457cdac13998575`.
-- Build environment: PlatformIO `gh_release_sticky`.
-- Binary: `CrossNext-Sticky-v2.0.5-factory.bin`.
-- Size: **6,119,104 bytes**.
-- SHA-256: `7bd19dd2148de9a63be046bf7c900e01e9714c33ed772cc8fc8ae40563505ed2`.
+- Release: [v2.1.1](https://github.com/loitq07/CrossNext-for-Sticky/releases/tag/v2.1.1).
+- Source reference: `2c64f7193cca4f19beb162d1a054001b67b5e63d`.
+- Build environment: PlatformIO `gh_release_sticky` (module ABI `179a735d`, `119/119` App Store modules published).
+- Binary: `CrossNext-Sticky-v2.1.1-factory.bin`.
+- Size: **6,245,536 bytes**.
+- SHA-256: `1c2025661885426dc5c8558c8a2bb8437be8dfa1099a14f93445da23547d316f`.
 - Flash offset: **0x0**; chip family: **ESP32-S3**.
 
 The source license is MIT. The included LICENSE preserves the upstream notice.
@@ -56,24 +60,26 @@ and Seeed Studio's hardware and FreeInk SDK. Loi Tran maintains the Sticky fork.
 
 ## Physical device test
 
-The maintainer supplied `assets/preview.jpg`, an updated real photo of CrossNext running on
+The maintainer supplied `assets/preview.jpg`, a real photo of CrossNext running on
 reTerminal Sticky showing the reading shelf with the Vietnamese title "DÁM BỊ GHÉT".
-The maintainer confirmed the device is running the release and that reading, touch/buttons,
-reboot with the reading position preserved, and USB reconnection work.
+Prior release `v2.0.5` passed physical hardware checks (reading, touch/buttons, reboot
+with position preserved, USB reconnection, App Store modules & CDS games); `v2.1.1`
+has been compiled cleanly with `gh_release_sticky` (`119/119` ABI modules published)
+and awaits on-device installation verification.
 
 - Hardware: reTerminal Sticky (ESP32-S3).
-- Tested firmware version: v2.0.5.
-- [x] Main reading workflow.
-- [x] Touch and physical buttons.
-- [x] Reboot with reading position preserved.
-- [x] USB reconnection.
-- [x] Display initialization and detection on screen hardware.
-- [x] App Store native modules & Pocket Play games with CDS UI styling.
+- Target firmware version: v2.1.1 (previous verified hardware baseline: v2.0.5).
+- [ ] Main reading workflow on v2.1.1.
+- [ ] Touch and physical buttons on v2.1.1.
+- [ ] Reboot with reading position preserved on v2.1.1.
+- [ ] USB reconnection on v2.1.1.
+- [ ] Display initialization and detection on screen hardware (v2.1.1).
+- [ ] App Store native modules, BookOrbit sync & Pocket Play games on v2.1.1.
 - [ ] Repeated clean installation of the exact submitted factory image.
 - [ ] Scheduled highlight wake, refresh quality and sleep-current measurement.
 
 The factory release package hash is verified above. The entry is marked experimental
-while extended acceptance checks remain open.
+while physical-device and extended acceptance checks for v2.1.1 remain open.
 
 ## Support
 
