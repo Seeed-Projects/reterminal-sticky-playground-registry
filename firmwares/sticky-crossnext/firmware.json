@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "id": "sticky-crossnext",
+  "name": "Sticky CrossNext",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "ereader",
+  "mode": "flash",
+  "status": "beta",
+  "summary": "CrossNext 2.1.0 for Sticky, with a Home Assistant app, downloadable apps, key sounds and quick settings you can choose.",
+  "description": "Sticky CrossNext is CrossNext 2.1.0 built for reTerminal Sticky: the EPUB and XTC reader, library, reading statistics, BookOrbit sync, study tools, apps and games. It adds a Home Assistant app that turns lights and switches on and off over your home Wi-Fi, apps you download from its catalog with Get apps, key sounds, and quick settings you can choose. A microSD card holds books and app data. Reading works offline, and Home Assistant, BookOrbit and Get apps need Wi-Fi.",
+  "author": {
+    "name": "Jahir Fiquitiva",
+    "url": "https://github.com/jahirfiquitiva"
+  },
+  "origin": {
+    "name": "Sticky CrossNext",
+    "url": "https://github.com/jahirfiquitiva/sticky-crossnext"
+  },
+  "source": {
+    "url": "https://github.com/jahirfiquitiva/sticky-crossnext/tree/f038c87fbb57f0820bebb4275bffdadd4efabdf6",
+    "license": "MIT"
+  },
+  "support": {
+    "url": "https://github.com/jahirfiquitiva/sticky-crossnext/issues"
+  },
+  "documentationUrl": "https://github.com/jahirfiquitiva/sticky-crossnext#readme",
+  "compatibility": {
+    "devices": ["reterminal-sticky"],
+    "notes": "Targets reTerminal Sticky (ESP32-S3, SSD1677 or SSD2677 screen, touch). The screen controller is detected at boot. Insert a FAT32 microSD card for books and app data."
+  },
+  "assets": {
+    "logo": "assets/logo.svg",
+    "preview": "assets/preview.jpg",
+    "previewAlt": "The Sticky CrossNext logo above six reTerminal Sticky screenshots: Home, quick settings, Home Assistant tiles, a power strip, a light's brightness and Downloaded apps"
+  },
+  "tags": ["ereader", "home-assistant", "apps", "games", "wifi", "touch"],
+  "flash": {
+    "versions": [
+      {
+        "version": "1.0.0",
+        "channel": "beta",
+        "manifestPath": "firmware/1.0.0/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "USB installation",
+        "description": "Connect Sticky with a USB data cable and use desktop Chrome or Edge. The complete factory image is installed at offset 0x0. Back up your microSD card before replacing firmware."
+      },
+      {
+        "title": "Home Assistant",
+        "description": "Create /homeassistant/config.json on the microSD card with your Home Assistant address and a long-lived access token, then open Apps > Home Assistant. The setup guide is in the project README."
+      },
+      {
+        "title": "Downloaded apps",
+        "description": "Open Apps > Downloaded apps and tap Get apps to browse the catalog and download an app over Wi-Fi."
+      }
+    ]
+  }
+}
