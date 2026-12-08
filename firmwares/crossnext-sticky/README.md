@@ -2,16 +2,23 @@
 
 CrossNext adapted for Seeed reTerminal Sticky, with English, Spanish and
 Vietnamese menus. This is a firmware-only community contribution using the
-v2.1.1 release built on CrossNext 2.1.0, featuring BookOrbit sleep/wake sync,
-inline dictionary lookup popups, an integrated App Store (22 apps, 28 games,
-54 StarDict dictionaries), SHT40 climate overlays, Power Off wallpapers,
-SSD2677 anti-ghosting, and automatic display controller detection for both
-screen revisions.
+v2.1.6 release built on CrossNext 2.1.0. It fixes newer SSD2677-screen units
+freezing on the Power off screen after powering off or sleeping, and adds
+multi-user reading profiles, EPUB footnote popups and on-device plugin setup
+guides, alongside BookOrbit sleep/wake sync, inline dictionary lookup popups,
+an integrated App Store (22 apps, 28 games, 54 StarDict dictionaries), SHT40
+climate overlays, Power Off wallpapers, SSD2677 anti-ghosting, and automatic
+display controller detection for both screen revisions.
 The source remains in the maintained upstream repository.
 
 ## Features
 
 - Read EPUB, TXT, Markdown and XTC/XTCH books with bookmarks, chapter reuse, 22 pt vector font, dotted line guides, and saved passages.
+- **SSD2677 power-off fix (`2.1.6`)**: units with the newer screen controller wake normally after Power off or sleep instead of freezing on the Power off screen.
+- **Multi-user profiles**: separate reading progress, settings, stats and app saves per reader, with a profile switcher in Quick Settings and a Netflix-style Power menu.
+- **EPUB footnote popup**: read notes over the current page, with multi-page notes, *Show in book* and *Return*.
+- **Plugin setup guides**: a Guide button on Dropbox and Google Drive sign-in screens, missing `config.json` detection, and plugin cards in Web Settings.
+- **Optional Clean UI refresh** (Settings > Display) to reduce ghosting and banding.
 - **BookOrbit (`2.1.0`)**: automatic sleep/wake reading progress sync with sleep-screen preview and remote catalog downloads.
 - **Inline dictionary popup**: compact definitions directly over the reading page with chained lookups and StarDict offline dictionaries.
 - **Redesigned Quotes & Library tools**: revamped Quotes reader/sleep highlights and per-book statistics reset.
@@ -44,12 +51,12 @@ quality and sleep current still need verification.
 
 ## Package origin
 
-- Release: [v2.1.1](https://github.com/loitq07/CrossNext-for-Sticky/releases/tag/v2.1.1).
-- Source reference: `2c64f7193cca4f19beb162d1a054001b67b5e63d`.
-- Build environment: PlatformIO `gh_release_sticky` (module ABI `179a735d`, `119/119` App Store modules published).
-- Binary: `CrossNext-Sticky-v2.1.1-factory.bin`.
-- Size: **6,245,536 bytes**.
-- SHA-256: `1c2025661885426dc5c8558c8a2bb8437be8dfa1099a14f93445da23547d316f`.
+- Release: [v2.1.6](https://github.com/loitq07/CrossNext-for-Sticky/releases/tag/v2.1.6).
+- Source reference: `d3699858f33dbe9477893b5b5514e7a54a7d929e`.
+- Build environment: PlatformIO `gh_release_sticky` (module ABI `82fed287`, `119/119` App Store modules published).
+- Binary: `CrossNext-Sticky-v2.1.6-factory.bin`.
+- Size: **6,372,528 bytes**.
+- SHA-256: `43978d44823a60e58ae56fbdb911e6649550af6d661a464925d35347b3262de6`.
 - Flash offset: **0x0**; chip family: **ESP32-S3**.
 
 The source license is MIT. The included LICENSE preserves the upstream notice.
@@ -63,23 +70,24 @@ and Seeed Studio's hardware and FreeInk SDK. Loi Tran maintains the Sticky fork.
 The maintainer supplied `assets/preview.jpg`, a real photo of CrossNext running on
 reTerminal Sticky showing the reading shelf with the Vietnamese title "DÁM BỊ GHÉT".
 Prior release `v2.0.5` passed physical hardware checks (reading, touch/buttons, reboot
-with position preserved, USB reconnection, App Store modules & CDS games); `v2.1.1`
+with position preserved, USB reconnection, App Store modules & CDS games); `v2.1.6`
 has been compiled cleanly with `gh_release_sticky` (`119/119` ABI modules published)
 and awaits on-device installation verification.
 
 - Hardware: reTerminal Sticky (ESP32-S3).
-- Target firmware version: v2.1.1 (previous verified hardware baseline: v2.0.5).
-- [ ] Main reading workflow on v2.1.1.
-- [ ] Touch and physical buttons on v2.1.1.
-- [ ] Reboot with reading position preserved on v2.1.1.
-- [ ] USB reconnection on v2.1.1.
-- [ ] Display initialization and detection on screen hardware (v2.1.1).
-- [ ] App Store native modules, BookOrbit sync & Pocket Play games on v2.1.1.
+- Target firmware version: v2.1.6 (previous verified hardware baseline: v2.0.5).
+- [ ] Main reading workflow on v2.1.6.
+- [ ] Touch and physical buttons on v2.1.6.
+- [ ] Reboot with reading position preserved on v2.1.6.
+- [ ] USB reconnection on v2.1.6.
+- [ ] Display initialization and detection on screen hardware (v2.1.6).
+- [ ] Power off and sleep, then wake, on an SSD2677 (newer screen) unit (v2.1.6).
+- [ ] App Store native modules, BookOrbit sync & Pocket Play games on v2.1.6.
 - [ ] Repeated clean installation of the exact submitted factory image.
 - [ ] Scheduled highlight wake, refresh quality and sleep-current measurement.
 
 The factory release package hash is verified above. The entry is marked experimental
-while physical-device and extended acceptance checks for v2.1.1 remain open.
+while physical-device and extended acceptance checks for v2.1.6 remain open.
 
 ## Support
 
