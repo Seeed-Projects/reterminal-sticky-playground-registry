@@ -8,7 +8,7 @@ configuration are optional; reading does not require a cloud service.
 
 - Author: [mengxiyou](https://github.com/mengxiyou)
 - Project, documentation, and support: [edcbook.cn](https://edcbook.cn/)
-- Package: firmware-only, version **3.2.0**
+- Package: firmware-only, version **3.2.2**
 - License: **LicenseRef-EDCBook-Firmware**, described in [LICENSE.txt](LICENSE.txt)
 
 ## Source availability and distribution
@@ -42,7 +42,7 @@ provided by the author for this submission.
    browser flasher in desktop Chrome or Edge when this entry is published.
    The device connection and bootloader instructions are available in the
    [Sticky hardware guide](https://www.seeedstudio.com/sticky/docs/zh/device-guide/hardware-overview/).
-3. Write `firmware/3.2.0/edcbook_20261130.bin` at **0x0**. It is a merged image, so
+3. Write `firmware/3.2.2/edcbook_20261207.bin` at **0x0**. It is a merged image, so
    do not write it at the application-only offset `0x10000`.
 4. Put DRM-free books on a microSD card with a card reader, insert the card,
    and restart the reader. Select a book in the file browser and use touch
@@ -55,6 +55,17 @@ On Sticky, USB is used for serial communication and firmware installation;
 this firmware does not provide USB mass-storage file transfer. The package
 uses the first 16 MiB of flash and includes its fonts and internal filesystem.
 DRM-protected books are not supported.
+
+## Version 3.2.2
+
+Adds support for a newer reTerminal Sticky hardware revision and extends the
+dynamic calendar with 2027 lunar calendar dates, solar terms, and almanac entries.
+Fixes intermittent Bluetooth startup failures and extra blank pages before
+some chapters when blank-line reduction is enabled.
+
+The contributor confirmed successful flashing on physical reTerminal Sticky
+hardware. The [manifest](firmware/3.2.2/manifest.json) records the supplied
+image size and SHA-256.
 
 ## Version 3.2.0
 

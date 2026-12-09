@@ -37,6 +37,11 @@
   "flash": {
     "versions": [
       {
+        "version": "3.2.2",
+        "channel": "stable",
+        "manifestPath": "firmware/3.2.2/manifest.json"
+      },
+      {
         "version": "3.2.0",
         "channel": "stable",
         "manifestPath": "firmware/3.2.0/manifest.json"
