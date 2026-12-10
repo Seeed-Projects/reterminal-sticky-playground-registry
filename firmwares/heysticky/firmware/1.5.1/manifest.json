@@ -1,6 +1,6 @@
 {
   "name": "HeySticky",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "flashSize": "32MB",
   "flashMode": "dio",
   "flashFreq": "80m",
@@ -31,8 +31,8 @@
         {
           "path": "heysticky.bin",
           "offset": 65536,
-          "size": 4501152,
-          "sha256": "d8473d339dc808c352a54c766c6a10bf5e333aaef324fc29ac2756d899aae877"
+          "size": 4504624,
+          "sha256": "bbb6d9b580ddaa9450244d63bc1763fc29c33f79cb8e01a5f7f4c8947308a800"
         }
       ]
     }

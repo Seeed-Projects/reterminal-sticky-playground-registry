@@ -9,7 +9,7 @@
 > once from this page; after that, updates come over Wi-Fi again. Settings stay; to-dos, notes
 > and books are on the microSD card.
 
-This community entry publishes HeySticky `1.5.0` for browser-based installation
+This community entry publishes HeySticky `1.5.1` for browser-based installation
 on reTerminal Sticky.
 
 HeySticky is a personal assistant firmware. The e-paper screen is a dashboard:
@@ -26,7 +26,7 @@ Project, full documentation and support:
 ## Package origin
 
 The four files are unchanged from the upstream
-[v1.5.0 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.5.0),
+[v1.5.1 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.5.1),
 built with the ESP32 Arduino core 3.3.12 and distributed under the upstream MIT
 license. The Reader's layout engine comes from
 [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader) (MIT);
@@ -37,7 +37,7 @@ its bundled licences are listed in the upstream `third_party/crosspoint/licenses
 | `bootloader.bin` | `0x0` | `bootloader.bin` | `6ca3000286a37da6936168f9484b54ed51b24a8c2ea8b3ffb3a77e9bb8dba645` |
 | `partition-table.bin` | `0x8000` | `partition-table.bin` | `8b6f55e8a9bb2413792a7383f5c0b93aa197c0af6c2ec3f6d2d4edba1e02a23e` |
 | `boot_app0.bin` | `0xe000` | `boot_app0.bin` | `f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0` |
-| `heysticky.bin` | `0x10000` | `heysticky.bin` | `d8473d339dc808c352a54c766c6a10bf5e333aaef324fc29ac2756d899aae877` |
+| `heysticky.bin` | `0x10000` | `heysticky.bin` | `bbb6d9b580ddaa9450244d63bc1763fc29c33f79cb8e01a5f7f4c8947308a800` |
 
 The partition table uses the 32 MB flash with two 8 MB OTA slots, both below
 16 MB, so later versions install over Wi-Fi from **Settings › Software Update**
@@ -130,7 +130,7 @@ the helper's certificate on your local network.
 | | |
 |---|---|
 | Device | reTerminal Sticky (ESP32-S3R8, 8 MB PSRAM, 32 MB flash, 3.97" e-paper, GT911 touch) |
-| Firmware | HeySticky 1.5.0 |
+| Firmware | HeySticky 1.5.1 |
 | Installation | esptool, the four files above at their offsets |
 | Result | See the pull request |
 
