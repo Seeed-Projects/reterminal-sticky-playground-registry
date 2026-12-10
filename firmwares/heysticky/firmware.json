@@ -78,7 +78,7 @@
       },
       {
         "title": "Installation",
-        "description": "The package writes the bootloader, partition table, OTA selector, and HeySticky application. Installed HeySticky before 1.3.1? Install this version once here: earlier versions use a flash layout that can't take updates this big over Wi-Fi. After that, later versions install over Wi-Fi from Settings › Software Update; settings stay."
+        "description": "The package writes the bootloader, partition table, OTA selector, and HeySticky application. Installed HeySticky older than 1.3.1 before 27 November 2026? Install this version once here: those installs use a flash layout that can't take updates this big over Wi-Fi. After that, later versions install over Wi-Fi from Settings › Software Update; settings stay."
       },
       {
         "title": "First setup",
