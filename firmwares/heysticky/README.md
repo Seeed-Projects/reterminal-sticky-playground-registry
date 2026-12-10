@@ -1,9 +1,11 @@
 # HeySticky
 
 > [!WARNING]
-> **Installed HeySticky before 1.3.1? Update once over USB.** Earlier versions
-> use a flash layout that can't take a Wi-Fi update as big as 1.3.1, so
-> Software Update on the Sticky can't install it. Install the latest version
+> **Installed HeySticky before 1.3.1, or before 27 November 2026? Update once
+> over USB.** Earlier versions use a flash layout that can't take a Wi-Fi update
+> as big as 1.3.1, so Software Update on the Sticky can't install it. 1.2.0 was
+> re-packed with the new layout on 27 November 2026; a 1.2.0 installed from this
+> page before then has the old one. Install the latest version
 > once from this page; after that, updates come over Wi-Fi again. Settings stay; to-dos, notes
 > and books are on the microSD card.
 
