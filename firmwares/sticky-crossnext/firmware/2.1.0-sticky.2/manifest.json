@@ -1,0 +1,19 @@
+{
+  "name": "Sticky CrossNext",
+  "version": "2.1.0-sticky.2",
+  "flashSize": "16MB",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "sticky-crossnext-2.1.0-sticky.2-factory.bin",
+          "offset": 0,
+          "size": 7992176,
+          "sha256": "37f38bbc9fbac6d296d676859f99c6642cca06c51594ccfcd2094a0502977a66"
+        }
+      ]
+    }
+  ]
+}

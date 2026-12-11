@@ -8,7 +8,7 @@
   "mode": "flash",
   "status": "beta",
   "summary": "CrossNext 2.1.0 for Sticky, with a Home Assistant app, an App Store of downloadable apps and games, and key sounds.",
-  "description": "Sticky CrossNext is CrossNext 2.1.0 built for reTerminal Sticky: the EPUB and XTC reader, library, reading statistics, BookOrbit sync, study tools, apps and games. It adds a Home Assistant app that turns lights and switches on and off over your home Wi-Fi, an App Store with games and apps you download to the card, key sounds with quiet hours, and quick settings you can choose. A microSD card holds books and app data. Reading works offline, and Home Assistant, BookOrbit and the App Store need Wi-Fi.",
+  "description": "Sticky CrossNext is CrossNext 2.1.0 built for reTerminal Sticky: the EPUB and XTC reader, library, reading statistics, BookOrbit sync, study tools, apps and games. It adds a Home Assistant app that turns lights and switches on and off over your home Wi-Fi, an App Store with games and apps you download to the card, key sounds with quiet hours, quick settings you can choose, footnotes in a popup, and Ignore touch, which keeps the buttons working while the screen ignores touch. A microSD card holds books and app data. Reading works offline, and Home Assistant, BookOrbit and the App Store need Wi-Fi.",
   "author": {
     "name": "Jahir Fiquitiva",
     "url": "https://github.com/jahirfiquitiva"
@@ -18,7 +18,7 @@
     "url": "https://github.com/jahirfiquitiva/sticky-crossnext"
   },
   "source": {
-    "url": "https://github.com/jahirfiquitiva/sticky-crossnext/tree/2df9d859ddcb08565b2e00dc5284cfa9534542cb",
+    "url": "https://github.com/jahirfiquitiva/sticky-crossnext/tree/4ba114de84594478dd095923e299a2bac445b6e6",
     "license": "MIT"
   },
   "support": {
@@ -37,6 +37,11 @@
   "tags": ["ereader", "home-assistant", "apps", "games", "wifi", "touch"],
   "flash": {
     "versions": [
+      {
+        "version": "2.1.0-sticky.2",
+        "channel": "beta",
+        "manifestPath": "firmware/2.1.0-sticky.2/manifest.json"
+      },
       {
         "version": "2.1.0-sticky.1",
         "channel": "beta",
