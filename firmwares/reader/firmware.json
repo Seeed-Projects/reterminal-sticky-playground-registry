@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "reader",
+  "name": "Reader+",
+  "group": "community",
+  "catalogSection": "draft",
+  "category": "other",
+  "mode": "external",
+  "status": "experimental",
+  "summary": "Weather, astronomical data, ISS, a calendar with notes and alerts, voice notes, and a CrossPoint reader—all included in the same package.",
+  "description": "Weather, astronomical data, ISS, a calendar with notes and alerts, voice notes, and a CrossPoint reader—all included in the same package.",
+  "author": {
+    "name": "Angel Esteban",
+    "url": "https://github.com/estebangel-crypto"
+  },
+  "source": {
+    "url": "https://github.com/estebangel-crypto/reader-plus",
+    "license": "MIT"
+  },
+  "support": {
+    "url": "https://github.com/estebangel-crypto/reader-plus"
+  },
+  "documentationUrl": "https://github.com/estebangel-crypto/reader-plus",
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ]
+  },
+  "assets": {
+    "preview": "assets/preview.jpg",
+    "previewAlt": "Weather, astronomical data, ISS, a calendar with notes and alerts, voice notes, and a CrossPoint reader—all included in the same package."
+  },
+  "tags": [
+    "reterminal",
+    "sticky",
+    "weather",
+    "astronomy",
+    "calendar",
+    "notes"
+  ],
+  "external": {
+    "label": "Visit project website",
+    "url": "https://estebangel-crypto.github.io/reader-plus/instalador/",
+    "description": "Weather, astronomical data, ISS, a calendar with notes and alerts, voice notes, and a CrossPoint reader—all included in the same package.",
+    "submission": {
+      "hostingReason": "The installation package is made of five separate parts written at different flash addresses: the bootloader, the partition table, the boot selector, the AstroWeather application (0x10000) and the CrossPoint application (0x650000). A single merged .bin would fill the gaps between these parts with 0xFF, including the NVS area where the user's notes and settings are stored, so flashing it would erase that data. The web installer writes only the program areas and leaves the user's data untouched. The partition table is custom, and the installer must write each part at its own offset, which is why a single .bin cannot be used.",
+      "userFlow": "Required: a reTerminal Sticky, a USB-C cable, and a computer with Google Chrome or Microsoft Edge.\n\n1. Open the installer page in Chrome or Edge.\n2. Connect the Sticky by USB and press the install button. Choose the serial port when asked.\n3. Wait for the installation to finish (a few minutes). Do not disconnect the device during this step.\n4. Restart the Sticky. The AstroWeather menu appears.\n5. Open Configuracion from the menu. Connect the phone to the WiFi network Sticky-Tiempo and open 192.168.4.1 in the browser. Choose the home WiFi, language, units, date format, week start and city, then press Aceptar. The device restarts.\n6. The menu offers Tiempo, Astro, CrossPoint (the book reader), Calendario, Avisos and Recuperar notas.\n\nExpected result: weather and astronomy data update automatically, the calendar works offline with notes and alerts, and the CrossPoint button opens the reader and returns to AstroWeather. Future updates are installed again from the same page.",
+      "siteRequirements": "No account, payment or software subscription is needed to install or use the weather, astronomy, calendar and notes features. Nothing is charged.\n\nRequired services and data:\n- WiFi, used only to download data and to check for new versions.\n- Open-Meteo: weather and UV data for the configured city (its coordinates are sent in the request).\n- Open Notify: position of the International Space Station.\n- NTP time servers: clock synchronisation.\n- GitHub Pages: version check file.\n\nOptional: voice dictation of notes. The user must create an account and an API key with Groq or OpenAI and enter it in the setup page. The recorded audio is sent to that service for transcription. No key is included in the package.\n\nNot needed: no location permission, no camera, no personal account, no payment data, and no third-party software on the computer beyond the browser."
+    }
+  }
+}
