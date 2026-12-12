@@ -9,9 +9,13 @@ Sticky CrossNext is [CrossNext](https://github.com/manuelx900/CrossNext) 2.1.0 b
 - **App Store**: open **Settings > Connectivity > App Store** and tap **Get apps and games** to download games and apps made for the Sticky. They show in **Games** and **Apps**, and you can add them to Home. The catalog shows which ones you already have, and which ones have an update. Each one credits its creator.
 - **Key sounds**: a click from the buzzer on every key press and tap, with its volume in **Settings > Controls > Key Sound**. Off by default. **Quiet hours** turn them off between a start and an end time.
 - **More games**: CrossNext's Trivia, Insider and Forehead are in **Games**.
-- **Quick settings**: swipe down from the top edge to open them. Each tile can be **Home**, **Settings** or **None**, set in **Settings > Display > Quick settings**.
+- **Quick settings**: swipe down from the top edge to open them. Each tile can be **Home**, **Settings**, **Tilt page turn**, **Power menu** or **None**, set in **Settings > Display > Quick settings**. **Power menu** opens Sleep, Power off and Restart.
+- **Ignore touch**: the screen ignores touch and the buttons keep working. Turn it on with the **Ignore touch** quick settings tile or **Settings > Controls > Ignore touch**, and hold both side buttons for 1 second to use touch again. A chime plays each time it turns on or off.
+- **Footnotes**: tapping a footnote in an EPUB shows it in a popup, with **Show in book** to go to it.
+- **Clean screen refresh** in **Settings > Display**, off by default. It refreshes Home, lists, sleep screens and images more fully, to reduce ghosting.
+- **Power off image**: copy a `poweroff.bmp` to the root of the microSD card to show it when the Sticky powers off.
 - **Go Home while reading**: swipe up from the bottom edge, and **Go Home** is next to **Done**.
-- **Sticky hardware**: both screen controllers (SSD1677 and SSD2677) are detected at boot, the Sticky stays on when it starts with USB connected, and files saved to the card get the device's date and time.
+- **Sticky hardware**: both screen controllers (SSD1677 and SSD2677) are detected at boot, the Sticky stays on when it starts with USB connected, files saved to the card get the device's date and time, and **Settings > System > Check for Updates** finds new Sticky CrossNext releases.
 
 ## Setup and controls
 
@@ -25,12 +29,12 @@ Reading Adventure, PET and The Intercept need the CrossNext 2.1.0 resources on t
 
 ## Package origin
 
-- Release: [v2.1.0-sticky.1](https://github.com/jahirfiquitiva/sticky-crossnext/releases/tag/v2.1.0-sticky.1).
-- Source reference: [`2df9d859ddcb08565b2e00dc5284cfa9534542cb`](https://github.com/jahirfiquitiva/sticky-crossnext/tree/2df9d859ddcb08565b2e00dc5284cfa9534542cb).
-- Build environment: PlatformIO `gh_release_sticky`.
-- Binary: `sticky-crossnext-2.1.0-sticky.1-factory.bin`, the same file as in the release.
-- Size: **7,971,120 bytes**.
-- SHA-256: `5d72b5a92a97a30b74d872f10e3ad11d2a5e0d35ed48ec9ab2124879516f74b9`.
+- Release: [v2.1.0-sticky.2](https://github.com/jahirfiquitiva/sticky-crossnext/releases/tag/v2.1.0-sticky.2).
+- Source reference: [`4ba114de84594478dd095923e299a2bac445b6e6`](https://github.com/jahirfiquitiva/sticky-crossnext/tree/4ba114de84594478dd095923e299a2bac445b6e6).
+- Build environment: PlatformIO `gh_release_sticky`, built by the release workflow on GitHub Actions.
+- Binary: `sticky-crossnext-2.1.0-sticky.2-factory.bin`, the same file as in the release.
+- Size: **7,992,176 bytes**.
+- SHA-256: `37f38bbc9fbac6d296d676859f99c6642cca06c51594ccfcd2094a0502977a66`.
 - Flash offset: **0x0**. Chip family: **ESP32-S3**.
 
 The source license is MIT. The included LICENSE preserves the upstream notices. Credit goes to [manuelx900/CrossNext](https://github.com/manuelx900/CrossNext), [CrossNext for Sticky](https://github.com/loitq07/CrossNext-for-Sticky) by [@loitq07](https://github.com/loitq07), [CrossPlay](https://github.com/ma-r-s/crossplay), [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader), and Seeed Studio's hardware and FreeInk SDK.
@@ -40,13 +44,14 @@ The source license is MIT. The included LICENSE preserves the upstream notices. 
 `assets/preview.jpg` shows the Sticky CrossNext logo above six screenshots taken on reTerminal Sticky: Home, quick settings, the Home Assistant tiles, a power strip's outlets, a light's brightness, and the App Store.
 
 - Hardware: reTerminal Sticky (ESP32-S3).
-- Tested firmware version: 2.1.0-sticky.1.
+- Tested firmware version: 2.1.0-sticky.2.
 - Installation: the submitted factory image written at `0x0` with esptool over USB, with the written data verified.
-- [x] Power-on and first boot.
-- [x] Main workflow: reading, the App Store, and downloading and opening apps.
+- [x] Power-on and first boot, to Home.
+- [x] Main workflow: reading, footnotes, quick settings and Ignore touch.
 - [x] Touch and physical buttons.
+- [x] Reset over USB, booting back to Home.
 - [x] Reboot with reading position preserved.
-- [ ] Repeated installation of the exact submitted factory image. Version 1.0.0 passed it, and this version was installed once.
+- [x] Repeated installation of the exact submitted factory image.
 
 ## Support
 
