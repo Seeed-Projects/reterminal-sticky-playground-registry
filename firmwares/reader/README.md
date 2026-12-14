@@ -7,7 +7,7 @@ Weather, astronomical data, ISS, a calendar with notes and alerts, voice notes, 
 - License: MIT
 - Destination: https://estebangel-crypto.github.io/reader-plus/instalador/
 - Destination domain: estebangel-crypto.github.io
-- Status: draft, awaiting maintainer review
+- Catalog: Community Firmwares / Other
 
 ## Why a usable .bin cannot be supplied
 
