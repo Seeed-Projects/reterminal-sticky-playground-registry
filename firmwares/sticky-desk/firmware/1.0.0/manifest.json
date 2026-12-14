@@ -1,0 +1,40 @@
+{
+  "name": "Sticky Desk",
+  "version": "1.0.0",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "bootloader.bin",
+          "offset": 0,
+          "size": 20224,
+          "sha256": "f0733191bf618ec796115ecc378b5311264723f3d0a3650fd098e386ffd6531b"
+        },
+        {
+          "path": "partitions.bin",
+          "offset": 32768,
+          "size": 3072,
+          "sha256": "bd0f7954aca2ef7d925ee21aaa1f3dc8822d1d6ce5cbbd26a135e5886bfff6ce"
+        },
+        {
+          "path": "boot_app0.bin",
+          "offset": 57344,
+          "size": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "path": "firmware.bin",
+          "offset": 65536,
+          "size": 1264480,
+          "sha256": "135ef82897985c112d79e0ba045aa461d97a279d632b3882c86cf5222f79033f"
+        }
+      ]
+    }
+  ]
+}
