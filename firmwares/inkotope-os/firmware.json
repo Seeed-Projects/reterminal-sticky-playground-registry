@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "inkotope-os",
+  "name": "Inkotope OS",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "smart-home",
+  "mode": "flash",
+  "status": "stable",
+  "summary": "A Lua app OS for the Sticky: clock, Home Assistant, EPUB reader, notes and to-dos, Bluetooth keyboard and a Wi-Fi file manager.",
+  "description": "A Lua app OS for the Sticky: clock, Home Assistant, EPUB reader, notes and to-dos, Bluetooth keyboard and a Wi-Fi file manager.",
+  "author": {
+    "name": "Jens Mahnke (Atomlabor)",
+    "url": "https://atomlabor.de"
+  },
+  "origin": {
+    "name": "Inkotope OS",
+    "url": "https://atomlabor.github.io/inkotope/"
+  },
+  "source": {
+    "url": "https://atomlabor.github.io/inkotope/",
+    "license": "MIT"
+  },
+  "support": {
+    "url": "https://atomlabor.github.io/inkotope/"
+  },
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "For Seeed Studio reTerminal Sticky with ESP32-S3 and 32MB flash."
+  },
+  "assets": {
+    "preview": "assets/preview.jpg",
+    "previewAlt": "A Lua app OS for the Sticky: clock, Home Assistant, EPUB reader, notes and to-dos, Bluetooth keyboard and a Wi-Fi file manager."
+  },
+  "flash": {
+    "versions": [
+      {
+        "version": "1.0.0",
+        "channel": "stable",
+        "manifestPath": "firmware/1.0.0/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect reTerminal Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Installation",
+        "description": "This package is a complete merged Sticky image. Use the erase option when replacing another firmware."
+      }
+    ]
+  }
+}
