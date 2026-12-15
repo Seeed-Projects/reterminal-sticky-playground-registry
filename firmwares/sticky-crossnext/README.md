@@ -16,6 +16,7 @@ Sticky CrossNext is [CrossNext](https://github.com/manuelx900/CrossNext) 2.1.0 b
 - **Clean screen refresh** in **Settings > Display**, off by default. It refreshes Home, lists, sleep screens and images more fully, to reduce ghosting.
 - **Power off image**: copy a `poweroff.bmp` to the root of the microSD card to show it when the Sticky powers off.
 - **Go Home while reading**: swipe up from the bottom edge, and **Go Home** is next to **Done**.
+- **Reader menu**: the options in the power button menu are grouped by what they do, with **Go Home** last, and the **More** tab in the swipe-up menu lists them in the same order.
 - **Progress sync fix**: syncing reading progress no longer restarts the device after it reconnects to Wi-Fi.
 - **Sticky hardware**: both screen controllers (SSD1677 and SSD2677) are detected at boot, the Sticky stays on when it starts with USB connected, files saved to the card get the device's date and time, and **Settings > System > Check for Updates** finds new Sticky CrossNext releases.
 
@@ -32,11 +33,11 @@ Reading Adventure, PET and The Intercept need the CrossNext 2.1.0 resources on t
 ## Package origin
 
 - Release: [v2.1.0-sticky.4](https://github.com/jahirfiquitiva/sticky-crossnext/releases/tag/v2.1.0-sticky.4).
-- Source reference: [`7771ffa8783a611eaa0a9880d0aeed5e0336f5be`](https://github.com/jahirfiquitiva/sticky-crossnext/tree/7771ffa8783a611eaa0a9880d0aeed5e0336f5be).
+- Source reference: [`fe30d0af373d2cb5760fdd1e30c3b7c9f399ef77`](https://github.com/jahirfiquitiva/sticky-crossnext/tree/fe30d0af373d2cb5760fdd1e30c3b7c9f399ef77).
 - Build environment: PlatformIO `gh_release_sticky`, built by the release workflow on GitHub Actions.
 - Binary: `sticky-crossnext-2.1.0-sticky.4-factory.bin`, the same file as in the release.
-- Size: **7,996,528 bytes**.
-- SHA-256: `5e2a44461b1cd949c7e0d7f04b29892d174d843e4c7f98db098727fd5006ce24`.
+- Size: **7,996,560 bytes**.
+- SHA-256: `0c5d0b189272bf36484aca2328f4f59fd0fca0133dfc0192164f86ff60d7ee78`.
 - Flash offset: **0x0**. Chip family: **ESP32-S3**.
 
 The source license is MIT. The included LICENSE preserves the upstream notices. Credit goes to [manuelx900/CrossNext](https://github.com/manuelx900/CrossNext), [CrossNext for Sticky](https://github.com/loitq07/CrossNext-for-Sticky) by [@loitq07](https://github.com/loitq07), [CrossPlay](https://github.com/ma-r-s/crossplay), [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader), and Seeed Studio's hardware and FreeInk SDK.
