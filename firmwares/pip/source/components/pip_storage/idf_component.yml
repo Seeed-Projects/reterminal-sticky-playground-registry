@@ -1,0 +1,3 @@
+dependencies:
+  # LittleFS for ESP-IDF (MIT; littlefs itself is BSD-3-Clause). See firmware/THIRD_PARTY.md.
+  joltwallet/littlefs: "~1.23.1"

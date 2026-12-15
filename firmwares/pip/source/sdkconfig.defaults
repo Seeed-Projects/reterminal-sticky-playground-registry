@@ -1,0 +1,57 @@
+CONFIG_IDF_TARGET="esp32s3"
+
+# 32 MB Winbond flash, quad-capable (eFuse); DIO matches the verified demo build.
+CONFIG_ESPTOOLPY_FLASHSIZE_32MB=y
+CONFIG_ESPTOOLPY_FLASHMODE_DIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+
+# A/B OTA layout with assets and userdata (docs/ARCHITECTURE_PLAN.md §3.14)
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE=y
+
+# 8 MB embedded octal PSRAM
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+# The PSRAM self-test took 436 ms of every boot (2026-11-06), including each
+# half-hourly indoor history wake.
+CONFIG_SPIRAM_MEMTEST=n
+
+# 8 KB left only 840 bytes never used at the first frame (Phase 3 inc. 10): main
+# keeps copies of the network status (~900 bytes each) on its stack.
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=12288
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+
+# Long file names on the SD card (update images, books)
+CONFIG_FATFS_LFN_HEAP=y
+CONFIG_FATFS_MAX_LFN=255
+# Book file names on the card come back as UTF-8.
+CONFIG_FATFS_API_ENCODING_UTF_8=y
+
+# No crash dumps while a Wi-Fi password or the transcription key can be in RAM
+# (plan §3.15); Phase 6 decides how to bring them back. The coredump partition
+# stays in the table.
+CONFIG_ESP_COREDUMP_ENABLE_TO_NONE=y
+
+# The Wi-Fi details and the key live in the default nvs partition, encrypted
+# with keys derived from the HMAC key in eFuse BLOCK_KEY5 (plan §3.15). Every
+# build that opens NVS must carry these three lines.
+CONFIG_NVS_ENCRYPTION=y
+CONFIG_NVS_SEC_KEY_PROTECT_USING_HMAC=y
+CONFIG_NVS_SEC_HMAC_EFUSE_KEY_ID=5
+
+# Wi-Fi keeps its configuration in RAM; pip_net stores the details itself.
+CONFIG_ESP_WIFI_NVS_ENABLED=n
+CONFIG_ESP_PHY_CALIBRATION_AND_DATA_STORAGE=n
+
+# Browsers send more header bytes than the default 512 (setup page).
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=2048
+# Bluetooth LE through NimBLE (Stage 1 companions, plan §4.2). The host's memory
+# lives in PSRAM so internal RAM stays for Wi-Fi, TLS and DMA. Legacy
+# advertising only; Wi-Fi/BLE software coexistence is enabled automatically.
+CONFIG_BT_ENABLED=y
+CONFIG_BT_NIMBLE_ENABLED=y
+CONFIG_BT_NIMBLE_MEM_ALLOC_MODE_EXTERNAL=y
+CONFIG_BT_NIMBLE_LOG_LEVEL_WARNING=y

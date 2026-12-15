@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "pip",
+  "name": "Pip",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "productivity",
+  "mode": "flash",
+  "status": "experimental",
+  "summary": "A friendly e-paper companion with a focus timer, notes, books, pictures, weather and more.",
+  "description": "Pip is an original little creature who lives on your Sticky, with everyday tools around it: a focus timer, notes and lists with voice notes, an e-book reader, pictures, Sudoku, a life counter, indoor and outdoor weather, and Wi-Fi and Bluetooth tools. A page Pip serves on your Wi-Fi lets you add books, pictures and notes from your phone. Wi-Fi setup uses Pip's own hotspot; weather comes from Open-Meteo; text for voice notes needs your own Whisper bridge.",
+  "author": {
+    "name": "Travis Darrow",
+    "url": "https://github.com/Velidoran"
+  },
+  "origin": {
+    "name": "Project repository",
+    "url": "https://github.com/Velidoran/pip-sticky"
+  },
+  "source": {
+    "url": "https://github.com/Velidoran/pip-sticky",
+    "license": "MIT",
+    "path": "source"
+  },
+  "support": {
+    "url": "https://github.com/Velidoran/pip-sticky/issues"
+  },
+  "documentationUrl": "https://github.com/Velidoran/pip-sticky#readme",
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "Tested on one reTerminal Sticky with the SSD1677 panel. SSD2677 panels are detected and use Sticky Bunny's driver, untested with Pip. Needs the 32 MB flash. Saving Wi-Fi details the first time permanently burns an eFuse key used to encrypt them."
+  },
+  "assets": {
+    "preview": "assets/preview.jpg",
+    "previewAlt": "Pip, a small cartoon creature, on the home screen of a reTerminal Sticky held upright"
+  },
+  "tags": [
+    "companion",
+    "productivity",
+    "ereader",
+    "wifi",
+    "touch",
+    "offline"
+  ],
+  "build": {
+    "system": "esp-idf",
+    "version": "v5.4.4",
+    "target": "esp32s3",
+    "projectPath": "source"
+  },
+  "flash": {
+    "versions": [
+      {
+        "version": "0.9.0",
+        "channel": "experimental",
+        "sourceBuild": true
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect the Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Permanent eFuse key",
+        "description": "The first time you save a Wi-Fi network, Pip permanently burns an encryption key into eFuse BLOCK_KEY5, so saved Wi-Fi details are encrypted. Other firmware, including Seeed's, still installs and runs afterwards."
+      },
+      {
+        "title": "Going back",
+        "description": "Install Seeed's official firmware from the Playground at any time. A full install erases Pip's notes and settings; make a backup on Pip's phone page first if you want to keep them."
+      }
+    ]
+  }
+}
