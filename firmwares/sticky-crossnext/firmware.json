@@ -18,7 +18,7 @@
     "url": "https://github.com/jahirfiquitiva/sticky-crossnext"
   },
   "source": {
-    "url": "https://github.com/jahirfiquitiva/sticky-crossnext/tree/2d48f9b7277f75177fbd2460875820710ab7c3dc",
+    "url": "https://github.com/jahirfiquitiva/sticky-crossnext/tree/7771ffa8783a611eaa0a9880d0aeed5e0336f5be",
     "license": "MIT"
   },
   "support": {
@@ -37,6 +37,11 @@
   "tags": ["ereader", "home-assistant", "apps", "games", "wifi", "touch"],
   "flash": {
     "versions": [
+      {
+        "version": "2.1.0-sticky.4",
+        "channel": "beta",
+        "manifestPath": "firmware/2.1.0-sticky.4/manifest.json"
+      },
       {
         "version": "2.1.0-sticky.3",
         "channel": "beta",
