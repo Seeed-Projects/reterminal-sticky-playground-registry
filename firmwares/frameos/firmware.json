@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "frameos",
+  "name": "FrameOS",
+  "group": "partner",
+  "catalogSection": "platform",
+  "mode": "external",
+  "status": "stable",
+  "summary": "Build touch apps in JavaScript or JSX with Tailwind, or install ready-made scenes on reTerminal Sticky.",
+  "description": "FrameOS turns the Sticky into a tiny touch computer: build apps in JavaScript or JSX with Tailwind classes that run natively on the ESP32-S3, or pick from dozens of ready-made ones, from a calendar to a PDF and ePub reader, games and even a browser.",
+  "origin": {
+    "name": "FrameOS",
+    "url": "https://frameos.net/"
+  },
+  "source": {
+    "url": "https://github.com/FrameOS/frameos",
+    "license": "AGPL-3.0"
+  },
+  "support": {
+    "url": "https://github.com/FrameOS/frameos/issues"
+  },
+  "documentationUrl": "https://frameos.net/devices/seeed-reterminal-sticky/",
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ]
+  },
+  "assets": {
+    "logo": "assets/logo.png",
+    "preview": "assets/logo.png",
+    "previewAlt": "FrameOS logo"
+  },
+  "tags": [
+    "javascript",
+    "touch",
+    "apps"
+  ],
+  "external": {
+    "label": "Flash",
+    "url": "https://flash.frameos.net/?board=seeed_reterminal_sticky",
+    "description": "Open the official FrameOS browser installer for reTerminal Sticky.",
+    "submission": {
+      "hostingReason": "Use the maintained FrameOS browser installer for the Sticky board preset and initial Wi-Fi configuration.",
+      "userFlow": "Connect the Sticky with a USB data cable, open the official installer, confirm the Seeed reTerminal Sticky preset, enter Wi-Fi details, grant access to the USB serial port, and flash. After reboot, follow the device guide to install and open a scene.",
+      "siteRequirements": "Use a desktop browser with Web Serial (such as Chrome or Edge) and grant USB serial access. The standalone installer needs no account or separate software according to FrameOS. FrameOS Cloud is optional. Confirm installer data handling and erase behavior before publication."
+    }
+  }
+}

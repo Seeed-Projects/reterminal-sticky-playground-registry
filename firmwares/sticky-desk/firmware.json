@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "id": "sticky-desk",
+  "name": "Sticky Desk",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "productivity",
+  "mode": "flash",
+  "status": "stable",
+  "summary": "Your personal pocket EDC. TODO, Calendar, timer, stopwatch, workout log, journal",
+  "description": "Your personal pocket EDC. TODO, Calendar, timer, stopwatch, workout log, journal",
+  "author": {
+    "name": "Lex Hooi"
+  },
+  "origin": {
+    "name": "Sticky Desk",
+    "url": "https://mym-sticky.ai.studio"
+  },
+  "source": {
+    "url": "https://mym-sticky.ai.studio",
+    "license": "MIT"
+  },
+  "support": {
+    "url": "https://mym-sticky.ai.studio"
+  },
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "For Seeed Studio reTerminal Sticky with ESP32-S3 and 32MB flash."
+  },
+  "assets": {
+    "preview": "assets/preview.png",
+    "previewAlt": "Your personal pocket EDC. TODO, Calendar, timer, stopwatch, workout log, journal"
+  },
+  "flash": {
+    "versions": [
+      {
+        "version": "1.0.0",
+        "channel": "stable",
+        "manifestPath": "firmware/1.0.0/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect reTerminal Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Installation",
+        "description": "This package writes each uploaded file to the flash offset recorded in the manifest."
+      }
+    ]
+  }
+}

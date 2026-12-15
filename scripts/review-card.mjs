@@ -215,12 +215,26 @@ export function collectReservedCatalogTouches(firmwareEntries, baseFirmwareEntri
   return touches;
 }
 
-function assessRisk({ entries, secrets, modelFiles, linkChecks, reservedCatalogTouches }) {
+function hasMissingDefaultVariant(firmware) {
+  const variants = firmware?.flash?.variants;
+  const versions = firmware?.flash?.versions;
+  if (!Array.isArray(variants) || variants.length === 0 || !Array.isArray(versions) || versions.length === 0) {
+    return false;
+  }
+  const defaultId = variants[0]?.id;
+  const newest = versions[0];
+  if (!defaultId || !newest) return false;
+  if (newest.variants === undefined) return !newest.manifestPath;
+  return !Array.isArray(newest.variants) || !newest.variants.some((entry) => entry?.id === defaultId);
+}
+
+function assessRisk({ entries, secrets, modelFiles, linkChecks, reservedCatalogTouches, missingDefaultVariants = [] }) {
   const reasons = [];
   if (secrets.length > 0) reasons.push('a possible secret appears in the diff');
   if (modelFiles.length > 0) reasons.push('model files are committed instead of linked');
   if (entries.outside.length > 0) reasons.push('files outside an entry directory changed');
   if (reservedCatalogTouches.length > 0) reasons.push('an official or partner firmware entry changed');
+  if (missingDefaultVariants.length > 0) reasons.push('the newest firmware version omits the default variant');
   if (reasons.length > 0) return { level: 'needs a close look', reasons };
 
   if (entries.firmwares.length > 0) reasons.push('a Sticky workflow needs its delivery and usage conditions reviewed');
@@ -345,6 +359,17 @@ function firmwareSection(entry, rawBaseUrl, linkChecks) {
     );
   }
 
+  if (hasMissingDefaultVariant(firmware)) {
+    const defaultLabel = reviewText(firmware.flash.variants[0]?.label || firmware.flash.variants[0]?.id || 'default');
+    const newestLabel = reviewText(firmware.flash.versions[0]?.version || 'latest');
+    lines.push(
+      '#### Default variant missing from newest version — flashing page would stay on an older release',
+      '',
+      `Version \`${newestLabel}\` does not include the first declared variant (\`${defaultLabel}\`), which the Playground flashing page selects by default.`,
+      '',
+    );
+  }
+
   const differingAuthors = (entry.authorReviews || []).filter((submission) => !submission.invalid);
   if (differingAuthors.length) {
     lines.push(
@@ -401,12 +426,14 @@ export function buildReviewCard({
 }) {
   const reservedTouches = reservedCatalogTouches
     ?? collectReservedCatalogTouches(firmwareEntries, baseFirmwareEntries);
+  const missingDefaultVariants = firmwareEntries.filter((entry) => !entry.removed && hasMissingDefaultVariant(entry.firmware));
   const risk = assessRisk({
     entries,
     secrets,
     modelFiles,
     linkChecks,
     reservedCatalogTouches: reservedTouches,
+    missingDefaultVariants,
   });
   const lines = [
     MARKER,

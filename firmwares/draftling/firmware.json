@@ -48,7 +48,7 @@
       {
         "id": "default",
         "label": "Default",
-        "description": "US English, UK, Ukrainian, Hebrew, Turkish Q, Crimean Tatar, Canadian French, and 16 European keyboard layouts"
+        "description": "US English, UK, Ukrainian, Hebrew, Turkish Q, Crimean Tatar, Canadian French, Belgian, French AZERTY (classic, AFNOR, and Linux), BEPO, Dvorak, and 16 European keyboard layouts"
       },
       {
         "id": "chinese",
@@ -56,54 +56,36 @@
         "description": "US English and Simplified Chinese pinyin input: type pinyin, then pick hanzi with Space or 1-9 from the status bar"
       },
       {
-        "id": "japanese",
-        "label": "Japanese",
-        "description": "US English and Japanese romaji input with kana-kanji conversion: type romaji, then convert with Space and pick kanji from the status bar"
-      },
-      {
-        "id": "korean",
-        "label": "Korean",
-        "description": "US English and Korean 2-set Hangul (Dubeolsik): jamo join into syllable blocks as you type"
-      },
-      {
-        "id": "vietnamese",
-        "label": "Vietnamese",
-        "description": "US English and Vietnamese Telex input: type the letters, then the tone and vowel marks"
+        "id": "jkv",
+        "label": "Japanese, Korean, Vietnamese",
+        "description": "US English plus Japanese romaji input with kana-kanji conversion, Korean 2-set Hangul (Dubeolsik), and Vietnamese Telex in one image; Ctrl+L cycles through them"
       },
       {
         "id": "indic",
         "label": "Indic",
-        "description": "US English plus Devanagari (Hindi, Marathi, Nepali), Bengali, and Tamil layouts, including InScript, Probhat, Tamil 99, and Taravinyas"
+        "description": "US English plus Devanagari (Hindi, Marathi, Nepali), Bengali, Telugu, and Tamil layouts, including InScript, Probhat, Sarala, Tamil 99, and Taravinyas"
       }
     ],
     "versions": [
       {
-        "version": "1.0.30",
+        "version": "1.0.34",
         "channel": "stable",
         "variants": [
           {
             "id": "default",
-            "manifestPath": "firmware/1.0.30/default/manifest.json"
+            "manifestPath": "firmware/1.0.34/default/manifest.json"
           },
           {
             "id": "chinese",
-            "manifestPath": "firmware/1.0.30/chinese/manifest.json"
+            "manifestPath": "firmware/1.0.34/chinese/manifest.json"
           },
           {
-            "id": "japanese",
-            "manifestPath": "firmware/1.0.30/japanese/manifest.json"
-          },
-          {
-            "id": "korean",
-            "manifestPath": "firmware/1.0.30/korean/manifest.json"
-          },
-          {
-            "id": "vietnamese",
-            "manifestPath": "firmware/1.0.30/vietnamese/manifest.json"
+            "id": "jkv",
+            "manifestPath": "firmware/1.0.34/jkv/manifest.json"
           },
           {
             "id": "indic",
-            "manifestPath": "firmware/1.0.30/indic/manifest.json"
+            "manifestPath": "firmware/1.0.34/indic/manifest.json"
           }
         ]
       }

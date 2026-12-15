@@ -1,0 +1,11 @@
+{
+  "version": "1.12.0",
+  "variant": null,
+  "submitter": {
+    "name": "Sticky OS"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "deviceTested": true
+}

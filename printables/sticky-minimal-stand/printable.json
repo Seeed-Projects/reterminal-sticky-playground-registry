@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "sticky-minimal-stand",
+  "name": "Sticky Minimal Stand",
+  "category": "stand",
+  "summary": "Stand w/ 2 slim rails, and an 18° tilt for comfortable reading, plus a wide U-shaped foot for touchscreen stability.",
+  "author": {
+    "name": "Tymotion",
+    "url": "https://makerworld.com/en/@Tymotion"
+  },
+  "download": {
+    "platform": "MakerWorld",
+    "url": "https://makerworld.com/en/models/3679225-reterminal-sticky-minimal-stand?from=search#profileId-4224897"
+  },
+  "preview": {
+    "image": "assets/preview.webp",
+    "alt": "Stand w/ 2 slim rails, and an 18° tilt for comfortable reading, plus a wide U-shaped foot for touchscreen stability."
+  },
+  "tags": [
+    "stand",
+    "minimal stand",
+    "epaper"
+  ]
+}

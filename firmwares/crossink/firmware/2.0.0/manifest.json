@@ -1,0 +1,40 @@
+{
+  "name": "CrossInk",
+  "version": "2.0.0",
+  "flashSize": "16MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 921600,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "sticky-bootloader.bin",
+          "offset": 0,
+          "size": 18736,
+          "sha256": "09c6a477ac9b33721e9ea455fda1e29dc5b2f35c85d0b858b693defcab6f19fb"
+        },
+        {
+          "path": "partitions.bin",
+          "offset": 32768,
+          "size": 4096,
+          "sha256": "9af3af2b74e944337ba85f2b0027ee80df160579a1ab746ba0f95853f618cd60"
+        },
+        {
+          "path": "sticky-boot-app0.bin",
+          "offset": 57344,
+          "size": 8192,
+          "sha256": "f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0"
+        },
+        {
+          "path": "firmware-sticky-v2.0.0.bin",
+          "offset": 65536,
+          "size": 5698528,
+          "sha256": "625ee055b75541a9edc12632e04ff7252d8c42498443ef9b17498870bacd861c"
+        }
+      ]
+    }
+  ]
+}

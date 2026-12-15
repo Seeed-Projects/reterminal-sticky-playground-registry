@@ -1,0 +1,22 @@
+{
+  "name": "Sticky Fokus",
+  "version": "0.3.5",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "sticky-0.3.5-merged.bin",
+          "offset": 0,
+          "size": 3495008,
+          "sha256": "52d264722d1316ab74d1cc1cac7a107c82a1d3986edab6277099248dace42668"
+        }
+      ]
+    }
+  ]
+}

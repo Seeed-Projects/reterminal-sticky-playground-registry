@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "variant": null,
+  "submitter": {
+    "name": "Lex Hooi"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "parts",
+  "deviceTested": true,
+  "photo": "submission-preview.png"
+}

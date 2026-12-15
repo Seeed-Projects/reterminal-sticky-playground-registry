@@ -143,6 +143,18 @@ test('lists the variants each firmware version offers on the review card', () =>
     });
     assert.match(card, /\| Version \| Channel \| Delivery \| Variants \|/);
     assert.match(card, /\| 1\.0\.28 \| stable \| firmware package \| Default, Chinese \|/);
+
+    firmware.flash.versions[0].variants = [
+      { id: 'chinese', manifestPath: 'firmware/1.0.28/chinese/manifest.json' },
+    ];
+    writeFileSync(join(firmwareDir, 'firmware.json'), `${JSON.stringify(firmware, null, 2)}\n`);
+    const missingDefaultCard = buildReviewCard({
+      entries: collectChangedEntries(['firmwares/draftling/firmware.json']),
+      firmwareEntries: [readFirmwareEntry(root, 'draftling')],
+    });
+    assert.match(missingDefaultCard, /\*\*needs a close look\*\*/);
+    assert.match(missingDefaultCard, /the newest firmware version omits the default variant/);
+    assert.match(missingDefaultCard, /Default variant missing from newest version/);
   } finally {
     rmSync(root, { recursive: true, force: true });
   }

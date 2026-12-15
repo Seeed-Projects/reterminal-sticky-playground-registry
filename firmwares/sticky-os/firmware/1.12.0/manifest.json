@@ -1,0 +1,22 @@
+{
+  "name": "Sticky OS",
+  "version": "1.12.0",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "sticky-os-full.bin",
+          "offset": 0,
+          "size": 4382880,
+          "sha256": "dd4aa2da611625366ec237858cb500b0b1c0863b25fa6ec3ba3a50b7e63a115a"
+        }
+      ]
+    }
+  ]
+}

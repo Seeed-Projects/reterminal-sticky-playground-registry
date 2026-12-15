@@ -1,16 +1,18 @@
 # Draftling
 
-This community entry publishes the Draftling 1.0.30 build for reTerminal
-Sticky for installation from the browser, in six language-pack variants:
+This community entry publishes the Draftling 1.0.34 build for reTerminal
+Sticky for installation from the browser, in four language-pack variants:
 
 | Variant | Keyboard input |
 |---|---|
-| Default | US English, UK, Ukrainian, Hebrew, German, French, Swiss German, Swiss French, Italian, Portuguese, Spanish, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, and Crimean Tatar (two variants) |
+| Default | US English, UK, Ukrainian, Hebrew, German, French (classic, AFNOR, and Linux AZERTY), Belgian, BEPO, Dvorak, Swiss German, Swiss French, Italian, Portuguese, Spanish, Swedish / Finnish, Norwegian, Danish, Polish, Czech, Slovak, Hungarian, Romanian, Croatian / Slovenian, Turkish Q, Canadian French, and Crimean Tatar (two variants) |
 | Chinese | US English and Simplified Chinese pinyin |
-| Japanese | US English and Japanese romaji input with kana-kanji conversion |
-| Korean | US English and Korean 2-set Hangul (Dubeolsik) |
-| Vietnamese | US English and Vietnamese Telex |
-| Indic | US English, Hindi / Marathi / Nepali (Devanagari), Bengali, and Tamil layouts |
+| JKV | US English, Japanese romaji input with kana-kanji conversion, Korean 2-set Hangul (Dubeolsik), and Vietnamese Telex; Ctrl+L cycles through them |
+| Indic | US English, Hindi / Marathi / Nepali (Devanagari), Bengali, Telugu, and Tamil layouts |
+
+In 1.0.34 the separate Japanese, Korean, and Vietnamese images of 1.0.30 are
+replaced by the single JKV pack. All three input methods are active at first;
+F1 -> Settings -> Keyboard -> Active layouts turns off the ones you do not need.
 
 Draftling is a writerdeck firmware. Its minimalist interface lets you edit
 Markdown files with no distractions, using any Bluetooth Low Energy keyboard.
@@ -20,12 +22,12 @@ Project homepage: [draftling.art](https://draftling.art/).
 
 The binaries come unchanged from the upstream web flasher
 ([clackups/draftling-flasher](https://github.com/clackups/draftling-flasher),
-`main` branch, commit `8fa17a95d573135e9d32bdb69ec5e38a16665f6f`,
-`firmware/v1.0.30/draftling-seeed_reterminal_sticky*.bin`). They were built
+`main` branch, commit `e9d407dbd95dbeee4522d7e319c3922b0d061cbd`,
+`firmware/v1.0.34/draftling-seeed_reterminal_sticky*.bin`). They were built
 from [clackups/draftling](https://github.com/clackups/draftling) release tag
-`v1.0.30` (commit `84bcf9c0bfe3158a7fe76ff2e852b802ff63f33f`) and are distributed under the upstream MIT license.
+`v1.0.34` (commit `6e3b77433de0dcd4cfeba84893357eb736ca2967`) and are distributed under the upstream MIT license.
 
-Each variant lives in its own directory under `firmware/1.0.30/<variant>/`.
+Each variant lives in its own directory under `firmware/1.0.34/<variant>/`.
 The upstream file names carry a `-<variant>` suffix for every variant except
 `default` (shown here for `chinese`):
 
@@ -52,11 +54,22 @@ from `ota_0`, so the device can switch to other Sticky firmware that expects an
 - Built-in Git sync over Wi-Fi (commit, fetch, rebase or merge, push) with
   GitHub or any smart-HTTP Git server.
 - Cursor and scroll position saved for each file.
-- Writing timer (new in 1.0.30): Ctrl+T starts a 15, 25, or 50 minute timer,
-  shown as a line growing along the right edge of the screen.
-- Language packs with input methods: Chinese pinyin, Japanese romaji with
-  kana-kanji conversion, Korean Dubeolsik, Vietnamese Telex, and Indic
-  (Devanagari, Bengali, and Tamil) layouts. See the upstream
+- Writing timer: Ctrl+T starts a 15, 25, or 50 minute timer, shown as a line
+  growing along the right edge of the screen.
+- New in 1.0.34: undo and redo (Ctrl+Z, Ctrl+Y), word deletion
+  (Ctrl+Backspace, Ctrl+Delete), jump to the start or end of the document
+  (Ctrl+PgUp, Ctrl+PgDn), and swapping split-screen panes (Ctrl+4).
+- New in 1.0.34: an EPUB reader for books on the microSD card, with chapters,
+  contents, pictures, and a saved reading position.
+- New in 1.0.34: a password-protected web file server (F1 -> Connectivity ->
+  Web file server) to browse, edit, upload, and download documents from a
+  phone or computer, on the configured Wi-Fi network or on the device's own
+  access point.
+- New in 1.0.34: optional rounded screen corners, a "Cursor on opening"
+  setting, and files that may stay outside projects.
+- Language packs with input methods: Chinese pinyin, a combined Japanese
+  (romaji with kana-kanji conversion), Korean (Dubeolsik), and Vietnamese
+  (Telex) pack, and Indic (Devanagari, Bengali, Telugu, and Tamil) layouts. See the upstream
   [language pack guide](https://github.com/clackups/draftling/blob/main/docs/language-packs.md).
 
 ## Controls on reTerminal Sticky
@@ -87,8 +100,9 @@ More hardware details are in the upstream
 ## Physical device test
 
 - Hardware: reTerminal Sticky production unit
-- Firmware version: 1.0.30, Default, Chinese, Japanese, Korean, Vietnamese,
-  and Indic variants
+- Firmware version: 1.0.34, Default, Chinese, JKV, and Indic variants
 - Package: the four parts listed above for each variant, at the offsets in
   its `manifest.json`
-- Result: TODO: fill in after testing the variants on the device.
+- Result: passed for all four variants: first boot, Bluetooth keyboard
+  editing, touch and hardware buttons, reboot with saved state, USB
+  reconnection, and repeated installation.

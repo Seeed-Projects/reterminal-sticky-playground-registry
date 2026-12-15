@@ -732,6 +732,39 @@ test('rejects a declared variant that no version offers and version variants wit
   assert.match(result.stderr, /variant-undeclared\/firmware\.json\.flash\.versions\[0\]\.variants: requires flash\.variants to declare each variant/);
 });
 
+test('rejects community variants where the newest release omits the default variant or duplicates the firmware name', () => {
+  const root = createRegistry();
+  const split = variantFirmware('sticky-os');
+  split.name = 'Sticky OS';
+  split.flash.variants = [
+    { id: 'default', label: 'Standard' },
+    { id: 'sticky-os', label: 'Sticky OS' },
+  ];
+  split.flash.versions = [
+    {
+      version: '1.12.0',
+      channel: 'stable',
+      variants: [{ id: 'sticky-os', manifestPath: 'firmware/1.12.0/sticky-os/manifest.json' }],
+    },
+    {
+      version: '1.6.0',
+      channel: 'stable',
+      manifestPath: 'firmware/1.6.0/manifest.json',
+    },
+  ];
+  const integrationDir = writeIntegration(root, split);
+  writeFileSync(join(integrationDir, 'README.md'), '# Sticky OS\n');
+  writeFlashPackage(integrationDir, 'firmware/1.12.0/sticky-os', '1.12.0');
+  writeFlashPackage(integrationDir, 'firmware/1.6.0', '1.6.0');
+
+  const result = runValidator(root);
+
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /flash\.versions\[0\]: must include the default variant "default"/);
+  assert.match(result.stderr, /flash\.variants\[1\]\.id: duplicates the firmware id "sticky-os"/);
+  assert.match(result.stderr, /flash\.variants\[1\]\.label: duplicates the firmware name "Sticky OS"/);
+});
+
 test('keeps variants to community and partner firmware-only packages', () => {
   const root = createRegistry();
   const official = variantFirmware('variant-official');

@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "variant": null,
+  "submitter": {
+    "name": "eszter007",
+    "url": "https://github.com/eszter007"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "deviceTested": true,
+  "releaseNotes": "Matcha Reader turns the Sticky into a pocket e-reader for Japanese and Chinese, and other languages too.\n\nRead novels in vertical text with furigana or pinyin. Look up any word in one touch, in books and in manga speech bubbles. Translate a page when you're stuck. Chinese covers Simplified and Traditional, Mandarin and Cantonese, with pinyin, zhuyin or jyutping in the dictionary entry.\n\nInstall the dictionaries and fonts from the release page on the SD card (Chinese needs its font).",
+  "photo": "submission-preview.png"
+}
