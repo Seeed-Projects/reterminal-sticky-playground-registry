@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "variant": null,
+  "submitter": {
+    "name": "Jens Mahnke (Atomlabor)",
+    "url": "https://atomlabor.de"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "deviceTested": true,
+  "releaseNotes": "Inkotope is an open firmware for the Seeed Studio reTerminal Sticky (ESP32-S3, 800×480 e-paper, touch, three buttons). It is built with ESPHome and adds a small Lua 5.4 app runtime, so apps can be added or updated from the SD card without reflashing.\n\nThe interface is English by default; German can be selected on the device.",
+  "photo": "submission-preview.jpg"
+}

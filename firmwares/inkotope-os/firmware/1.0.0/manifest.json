@@ -1,0 +1,22 @@
+{
+  "name": "Inkotope OS",
+  "version": "1.0.0",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "inkotope.factory.bin",
+          "offset": 0,
+          "size": 3178496,
+          "sha256": "e1a9c2e5581f782dfce4556d2b942c5fbf25efc678acdeeffbd0a52a6ec92c9b"
+        }
+      ]
+    }
+  ]
+}
