@@ -1,0 +1,3 @@
+dependencies:
+  # mDNS, so the phone page answers at pip.local (Apache-2.0). See firmware/THIRD_PARTY.md.
+  espressif/mdns: "^1.8.0"
