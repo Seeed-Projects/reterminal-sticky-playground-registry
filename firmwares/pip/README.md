@@ -1,21 +1,28 @@
 # Pip
 
-Pip is an original little creature who lives on your reTerminal Sticky, with
-everyday tools around it:
-- a focus timer;
-- notes and lists, with voice notes;
-- an e-book reader (DRM-free EPUB and TXT);
-- pictures and picture sleep screens;
-- Sudoku and a life counter for 2 to 4 players;
-- indoor and outdoor weather;
-- Wi-Fi tools (a survey, a connection test, and a listen-only monitor);
-- meeting other Pips over Bluetooth.
+Pip is an original little creature who lives on your reTerminal Sticky, with a
+real toolkit around it.
 
-A page that Pip serves on your Wi-Fi (the *phone page*) adds books, pictures
-and notes from a phone or computer. It also makes backups and installs
-updates.
+- **A companion, not a mascot.** Pip's moods follow your day. It's always glad
+  to see you back (no guilt, no dying pet), keeps a journal of your time
+  together, and dresses up for ten occasions, your birthday included.
+- **Everyday tools:** an EPUB and TXT reader with covers and bookmarks, notes
+  and lists, a focus timer, indoor and outdoor weather, Sudoku and a
+  multi-touch life counter for 2 to 4 players.
+- **Lists you can talk to.** Hold OK and say "add milk to the shopping list".
+  Pip records offline, your own transcription server writes it down, and the
+  items land on the list.
+- **A Wi-Fi lab that only listens:** a survey of every channel, a step-by-step
+  connection check, and a monitor that charts busy channels, counts
+  disconnects and handshakes, and saves PCAP files for Wireshark.
+- **Pip meets Pip.** Two Pips that see each other over Bluetooth say hello and
+  remember each other. Pip also recognizes Pwnagotchis from their beacons.
+- **No app, no account.** A page Pip serves on your Wi-Fi (the *phone page*)
+  adds books, pictures and notes from a phone or computer, makes backups and
+  installs updates.
 
-The project, with the full user guide: <https://github.com/Velidoran/pip-sticky>
+The project, with screenshots and the full user guide:
+<https://github.com/Velidoran/pip-sticky>
 
 ## Controls
 
