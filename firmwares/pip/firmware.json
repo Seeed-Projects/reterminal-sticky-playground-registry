@@ -7,8 +7,8 @@
   "category": "productivity",
   "mode": "flash",
   "status": "experimental",
-  "summary": "A friendly e-paper companion with a focus timer, notes, books, pictures, weather and more.",
-  "description": "Pip is an original little creature who lives on your Sticky, with everyday tools around it: a focus timer, notes and lists with voice notes, an e-book reader, pictures, Sudoku, a life counter, indoor and outdoor weather, and Wi-Fi and Bluetooth tools. A page Pip serves on your Wi-Fi lets you add books, pictures and notes from your phone. Wi-Fi setup uses Pip's own hotspot; weather comes from Open-Meteo; text for voice notes needs your own Whisper bridge.",
+  "summary": "A little pet with moods and holiday outfits, plus books, voice-to-list notes, a listen-only Wi-Fi lab and Pips that meet over Bluetooth.",
+  "description": "Pip is a little creature who lives on your Sticky. Its moods follow your day, it's always glad to see you back (no guilt, no dying pet), it keeps a journal of your time together, and it dresses up for ten occasions, your birthday included. Around Pip is a real toolkit: an EPUB reader with covers and bookmarks, lists you fill by voice (\"add milk to the shopping list\"), a focus timer, weather, Sudoku and a multi-touch life counter. For the curious: a Wi-Fi lab that only listens (survey, connection check, deauth and handshake counts, PCAP for Wireshark), Pip-to-Pip hellos over Bluetooth, and Pwnagotchi spotting. No app or account: your phone uses a page Pip serves on your Wi-Fi. Voice-note text needs your own transcription server; a small Whisper bridge comes with Pip.",
   "author": {
     "name": "Travis Darrow",
     "url": "https://github.com/Velidoran"
@@ -37,11 +37,11 @@
     "previewAlt": "Pip, a small cartoon creature, on the home screen of a reTerminal Sticky held upright"
   },
   "tags": [
-    "companion",
-    "productivity",
+    "virtual-pet",
     "ereader",
+    "voice-notes",
     "wifi",
-    "touch",
+    "bluetooth",
     "offline"
   ],
   "build": {
