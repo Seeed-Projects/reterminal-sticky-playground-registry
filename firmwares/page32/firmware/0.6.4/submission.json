@@ -1,0 +1,13 @@
+{
+  "version": "0.6.4",
+  "variant": null,
+  "submitter": {
+    "name": "toastyduckpond"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "deviceTested": true,
+  "releaseNotes": "Fixed the refresh issue.",
+  "photo": "submission-preview.png"
+}
