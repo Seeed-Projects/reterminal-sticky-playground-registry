@@ -7,8 +7,8 @@
   "category": "productivity",
   "mode": "flash",
   "status": "beta",
-  "summary": "E-paper assistant: clock, weather, voice to-dos and notes, EPUB books, Bambu Lab prints and AI plan limits. English and Vietnamese.",
-  "description": "HeySticky turns Sticky into an e-paper home dashboard with a big clock, Open-Meteo weather, indoor temperature and humidity, and today's to-dos. Hold the top button and talk: an AI turns what you say into to-dos with deadlines or a note, using your own OpenAI-compatible API key (OpenRouter by default). It also reads EPUB, TXT and Markdown books, shows a Bambu Lab printer's progress and alerts, and shows your Claude, Codex and Gemini limits read by a helper on your Mac. To-dos and notes stay on the Sticky or the microSD card, books on the card, and a phone page on the Sticky lets you set up Wi-Fi, edit to-dos and notes, and upload books and fonts. Updates install over Wi-Fi from GitHub Releases.",
+  "summary": "E-paper assistant: clock, weather, voice to-dos, Focus timers, notes, EPUB books, Bambu Lab prints and AI limits. English and Vietnamese.",
+  "description": "HeySticky turns Sticky into an e-paper home dashboard with a big clock, Open-Meteo weather, indoor temperature and humidity, and today's to-dos. Hold the top button and talk: an AI turns what you say into to-dos with deadlines or a note, using your own OpenAI-compatible API key (OpenRouter by default). To-do offers Day (timeline and flat list), Week, All, Focus timers (Pomodoro, Timer, Countdown) and a Workday summary, rotating horizontal on its long edge. It also reads EPUB, TXT and Markdown books, shows a Bambu Lab printer's progress and alerts, and shows your Claude, Codex and Gemini limits via a Mac helper. To-dos, focus logs and notes stay on the Sticky or microSD card; updates install over Wi-Fi from GitHub Releases.",
   "author": {
     "name": "Duy Ta",
     "url": "https://github.com/TaDuy2005"
@@ -45,6 +45,11 @@
   ],
   "flash": {
     "versions": [
+      {
+        "version": "1.7.0",
+        "channel": "beta",
+        "manifestPath": "firmware/1.7.0/manifest.json"
+      },
       {
         "version": "1.6.1",
         "channel": "beta",
