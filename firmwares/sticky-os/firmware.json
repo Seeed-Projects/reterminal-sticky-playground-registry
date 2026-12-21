@@ -7,8 +7,8 @@
   "category": "productivity",
   "mode": "flash",
   "status": "stable",
-  "summary": "Calm apps for the fridge door: clock, weather, calendar, notes, photos, books, games and a geometry tutor, in ten languages.",
-  "description": "Calm apps for the fridge door: clock, weather, calendar, notes, photos, books, games and a geometry tutor, in ten languages.",
+  "summary": "Calm apps for the fridge door: clock, weather, calendar, notes, photos, books, games and a geometry tutor, in eleven languages.",
+  "description": "Calm apps for the fridge door: clock, weather, calendar, notes, photos, books, games and a geometry tutor, in eleven languages. Optional apps add Home Assistant dashboards, a computer monitor and a calculator. No account is needed. The AI features (voice notes, recipes, quizzes) use your own OpenAI or OpenRouter key.",
   "author": {
     "name": "Sticky OS",
     "url": "https://github.com/Sticky-OS/sticky-os"
@@ -24,7 +24,7 @@
   "support": {
     "url": "https://github.com/Sticky-OS/sticky-os/issues"
   },
-  "documentationUrl": "https://sticky-os.space.fast/blog/install-custom-firmware-reterminal-sticky/",
+  "documentationUrl": "https://stickyos.org/blog/install-custom-firmware-reterminal-sticky/",
   "compatibility": {
     "devices": [
       "reterminal-sticky"
@@ -33,7 +33,7 @@
   },
   "assets": {
     "preview": "assets/preview.png",
-    "previewAlt": "Calm apps for the fridge door: clock, weather, calendar, notes, photos, books, games and a geometry tutor, in ten languages."
+    "previewAlt": "Calm apps for the fridge door: clock, weather, calendar, notes, photos, books, games and a geometry tutor, in eleven languages."
   },
   "tags": [
     "dashboard",
@@ -44,6 +44,11 @@
   ],
   "flash": {
     "versions": [
+      {
+        "version": "1.25.1",
+        "channel": "stable",
+        "manifestPath": "firmware/1.25.1/manifest.json"
+      },
       {
         "version": "1.12.0",
         "channel": "stable",
