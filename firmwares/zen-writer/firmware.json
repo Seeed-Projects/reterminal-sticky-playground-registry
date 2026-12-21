@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "zen-writer",
+  "name": "ZEN-Writer",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "writing",
+  "mode": "flash",
+  "status": "beta",
+  "summary": "A distraction-free typewriter: pair a Bluetooth keyboard and write, in German or English, with an optional online library.",
+  "description": "ZEN-Writer turns Sticky into a typewriter and nothing else: a Bluetooth Low Energy keyboard, books and texts on the device, notes per book you can swipe through, and a daily writing goal. It works fully offline. Paired with a free Hermes 3000 account over Wi-Fi, texts are backed up and can be read and downloaded as Word or PDF, and updates arrive over the air.",
+  "author": {
+    "name": "Hermes 3000 (HybridAI)",
+    "url": "https://hermes3000.ai/schreibmaschine"
+  },
+  "origin": {
+    "name": "ZEN-Writer",
+    "url": "https://hermes3000.ai/schreibmaschine"
+  },
+  "source": {
+    "url": "https://github.com/HybridAIOne/zen-writer-firmware",
+    "license": "GPL-3.0-or-later"
+  },
+  "support": {
+    "url": "https://github.com/HybridAIOne/zen-writer-firmware/issues"
+  },
+  "documentationUrl": "https://hermes3000.ai/zen-writer/guide",
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "Requires a Bluetooth Low Energy keyboard (tested: Logitech K650 on Sticky; Logitech Pebble Keys 2 K380s on the reTerminal E1001). Uses the touch panel only to swipe through notes. Wi-Fi is optional."
+  },
+  "assets": {
+    "preview": "assets/preview.jpg",
+    "previewAlt": "ZEN-Writer start screen on reTerminal Sticky in a stand, with a mechanical Bluetooth keyboard in front"
+  },
+  "tags": [
+    "writing",
+    "typewriter",
+    "bluetooth",
+    "keyboard",
+    "offline",
+    "wifi"
+  ],
+  "flash": {
+    "versions": [
+      {
+        "version": "0.4.0",
+        "channel": "beta",
+        "manifestPath": "firmware/0.4.0/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect reTerminal Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Installation",
+        "description": "The package writes the bootloader, partition table, OTA data, and the ZEN-Writer application (dual-OTA layout). On first start the device asks for its language (Deutsch or English); the keyboard layout follows it and can be changed in the settings."
+      },
+      {
+        "title": "Keyboard",
+        "description": "Put a Bluetooth Low Energy keyboard into pairing mode; the screen shows a six-digit code to type on the keyboard, then Enter. Esc opens the menu. On the device: up and down choose, a short press on the power button opens, holding it goes back."
+      }
+    ]
+  }
+}
