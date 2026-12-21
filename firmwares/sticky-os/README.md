@@ -26,5 +26,6 @@ Optional apps, installed from the setup app, add Home Assistant dashboards, a co
 - SHA-256: `09e46e5819537d41569abd8d0d90541ecf3a2930990dd49c3171c208e8d8b944`
 - Origin: unchanged from the project's [v1.26.0 GitHub Release](https://github.com/Sticky-OS/sticky-os/releases/tag/v1.26.0), built by GitHub Actions
 - Flash and chip: 32 MB, ESP32-S3
+- Tested hardware: reTerminal Sticky (ESP32-S3R8, SSD1677 panel, GT911 touch)
 
 Submitted by [Sticky OS](https://github.com/Sticky-OS/sticky-os).
