@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "variant": null,
+  "submitter": {
+    "name": "Jens Mahnke (Atomlabor)"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "deviceTested": true,
+  "releaseNotes": "New: time zone picker (22 zones with DST, or Automatic from Home Assistant) and screen orientation (Automatic / Landscape / Portrait, 180° flip) in Settings > Time & Display; step-by-step Bluetooth LE keyboard pairing guide. Fixed: Notes, on-screen keyboard, SD card manager and crash screen were partly German in English mode; firmware error messages now follow the UI language; keyboard layout follows the UI language until changed. Release: https://github.com/atomlabor/inkotope/releases/tag/v1.1.0"
+}
