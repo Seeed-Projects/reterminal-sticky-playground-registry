@@ -1,0 +1,22 @@
+{
+  "name": "PagE32",
+  "version": "0.6.8",
+  "flashSize": "32MB",
+  "flashMode": "dio",
+  "flashFreq": "80m",
+  "baudRate": 460800,
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-S3",
+      "parts": [
+        {
+          "path": "sticky-reader-0.6.8.bin",
+          "offset": 0,
+          "size": 4762688,
+          "sha256": "2f153f9f45669f6456054dd42458a1074eb0257066a53a7fe2abac63e989a988"
+        }
+      ]
+    }
+  ]
+}

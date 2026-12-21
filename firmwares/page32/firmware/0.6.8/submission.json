@@ -1,0 +1,12 @@
+{
+  "version": "0.6.8",
+  "variant": null,
+  "submitter": {
+    "name": "toastyduckpond"
+  },
+  "requiresAuthorReview": false,
+  "reviewStatus": "maintainer_review_required",
+  "packageKind": "merged",
+  "deviceTested": true,
+  "releaseNotes": "Fixed refresh freezes"
+}
