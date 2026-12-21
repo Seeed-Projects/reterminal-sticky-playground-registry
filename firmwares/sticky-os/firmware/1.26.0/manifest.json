@@ -1,6 +1,6 @@
 {
   "name": "Sticky OS",
-  "version": "1.25.1",
+  "version": "1.26.0",
   "flashSize": "32MB",
   "flashMode": "dio",
   "flashFreq": "80m",
@@ -13,8 +13,8 @@
         {
           "path": "sticky-os-full.bin",
           "offset": 0,
-          "size": 4724224,
-          "sha256": "a972b7db002a9b8ab3eaecabc45c17e2ddc536070972dcabb01ac45eb5d24986"
+          "size": 4858128,
+          "sha256": "09e46e5819537d41569abd8d0d90541ecf3a2930990dd49c3171c208e8d8b944"
         }
       ]
     }
