@@ -150,7 +150,9 @@ the helper's certificate on your local network.
 | | |
 |---|---|
 | Device | reTerminal Sticky (ESP32-S3R8, 8 MB PSRAM, 32 MB flash, 3.97" e-paper, GT911 touch) |
+| Firmware | HeySticky 1.8.1 |
 | Installation | esptool, the four package files at their offsets |
+| Result | Passed |
 
 Upstream device tests for v1.0.0 – v1.4.0 (first boot, Home, To-do, Notes,
 Reader, languages, sleep and power, over-the-air update, AI voice, phone pages,
