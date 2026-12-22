@@ -58,8 +58,8 @@ table, matching the re-packed upstream
 - **Poster:** put a to-do on one of 26 wallpapers (Everyday, Christmas, Lunar
   New Year, 3D Printing) as a reminder. Open the to-do, tap **Wallpaper**, pick
   one and tap **Show on Poster**. The Poster page sits left of Home, shows the
-  to-do and its deadline, turns with the Sticky and stays up in
-  deep sleep; a short press of the top button wakes it.
+  to-do and its deadline, turns with the Sticky and stays up in deep sleep; a
+  short press of the top button wakes it.
 - **To-do & Focus:** Day (8-hour timeline with live `now` marker and a flat Day
   list view), Week (seven-day overview), and All (collapsible groups) with
   deadlines. Start Pomodoro, Timer, or Countdown focus sessions from any task,
@@ -150,9 +150,7 @@ the helper's certificate on your local network.
 | | |
 |---|---|
 | Device | reTerminal Sticky (ESP32-S3R8, 8 MB PSRAM, 32 MB flash, 3.97" e-paper, GT911 touch) |
-| Firmware | HeySticky 1.8.1 |
-| Installation | esptool, the four files above at their offsets |
-| Result | See the pull request |
+| Installation | esptool, the four package files at their offsets |
 
 Upstream device tests for v1.0.0 – v1.4.0 (first boot, Home, To-do, Notes,
 Reader, languages, sleep and power, over-the-air update, AI voice, phone pages,
