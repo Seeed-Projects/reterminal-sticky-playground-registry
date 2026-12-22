@@ -9,7 +9,7 @@
 > once from this page; after that, updates come over Wi-Fi again. Settings, to-dos, notes
 > and books stay.
 
-This community entry publishes HeySticky `1.7.0` for browser-based installation
+This community entry publishes HeySticky `1.8.1` for browser-based installation
 on reTerminal Sticky.
 
 HeySticky is a personal assistant firmware. The e-paper screen is a dashboard:
@@ -26,7 +26,7 @@ Project, full documentation and support:
 ## Package origin
 
 The four files are unchanged from the upstream
-[v1.7.0 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.7.0),
+[v1.8.1 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.8.1),
 built with the ESP32 Arduino core 3.3.12 and distributed under the upstream MIT
 license. The Reader's layout engine comes from
 [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader) (MIT);
@@ -37,7 +37,7 @@ its bundled licences are listed in the upstream `third_party/crosspoint/licenses
 | `bootloader.bin` | `0x0` | `bootloader.bin` | `6ca3000286a37da6936168f9484b54ed51b24a8c2ea8b3ffb3a77e9bb8dba645` |
 | `partition-table.bin` | `0x8000` | `partition-table.bin` | `8b6f55e8a9bb2413792a7383f5c0b93aa197c0af6c2ec3f6d2d4edba1e02a23e` |
 | `boot_app0.bin` | `0xe000` | `boot_app0.bin` | `f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0` |
-| `heysticky.bin` | `0x10000` | `heysticky.bin` | `99a2f79c2aa71894950f689147232cf6bc42deb76beb7c7f988c8432e47973fd` |
+| `heysticky.bin` | `0x10000` | `heysticky.bin` | `a72da9d12ad6e32bd181742bb4f76664ab3c396031436b85cb5c0f3accc65968` |
 
 The partition table uses the 32 MB flash with two 8 MB OTA slots, both below
 16 MB, so later versions install over Wi-Fi from **Settings › Software Update**
@@ -52,7 +52,14 @@ table, matching the re-packed upstream
 ## Features
 
 - **Home:** greeting, clock (built-in RTC, 12-hour AM / PM), weather, indoor
-  temperature and humidity, today's to-do count.
+  temperature and humidity, today's to-do count. The **Homepage** app (Apps
+  page 2) picks one of 4 layouts: Original, Desk Almanac, Paper Sticky (with
+  its own art) and Split-Flap & Stamp.
+- **Poster:** put a to-do on one of 26 wallpapers (Everyday, Christmas, Lunar
+  New Year, 3D Printing) as a reminder. Open the to-do, tap **Wallpaper**, pick
+  one and tap **Show on Poster**. The Poster page sits left of Home, shows the
+  to-do and its deadline, turns with the Sticky and stays up in
+  deep sleep; a short press of the top button wakes it.
 - **To-do & Focus:** Day (8-hour timeline with live `now` marker and a flat Day
   list view), Week (seven-day overview), and All (collapsible groups) with
   deadlines. Start Pomodoro, Timer, or Countdown focus sessions from any task,
@@ -106,6 +113,8 @@ table, matching the re-packed upstream
 | Reader menu | Tap the middle of the page |
 | Tick / open a to-do | Tap its box / tap its title |
 | Day list / Day timeline (To-do) | On Day, swipe right-to-left for the flat list; swipe left-to-right or press DOWN to return |
+| Put a to-do on the Poster | Open it, tap Wallpaper, pick one, then Show on Poster |
+| Poster | On Home, swipe left-to-right (right-to-left back to Home) |
 | Talk to AI | Hold the top button while you speak, then let go |
 | Turn off | Hold UP + DOWN together for 3 s |
 | Turn on | Hold the top button for 2 s |
@@ -141,7 +150,7 @@ the helper's certificate on your local network.
 | | |
 |---|---|
 | Device | reTerminal Sticky (ESP32-S3R8, 8 MB PSRAM, 32 MB flash, 3.97" e-paper, GT911 touch) |
-| Firmware | HeySticky 1.7.0 |
+| Firmware | HeySticky 1.8.1 |
 | Installation | esptool, the four files above at their offsets |
 | Result | See the pull request |
 
