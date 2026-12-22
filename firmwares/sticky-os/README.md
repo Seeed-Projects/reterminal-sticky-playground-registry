@@ -21,10 +21,10 @@ Optional apps, installed from the setup app, add Home Assistant dashboards, a co
 
 ## Package
 
-- Version: 1.27.1
+- Version: 1.28.0
 - `sticky-os-full.bin` at 0x0 (4872288 bytes)
 - SHA-256: `7ae9d09131e883bb0857de7f15a54ddfd7a76a49bfad2d2735130667474a74fe`
-- Origin: unchanged from the project's [v1.27.1 GitHub Release](https://github.com/Sticky-OS/sticky-os/releases/tag/v1.27.1), built by GitHub Actions
+- Origin: unchanged from the project's [v1.28.0 GitHub Release](https://github.com/Sticky-OS/sticky-os/releases/tag/v1.28.0), built by GitHub Actions
 - Flash and chip: 32 MB, ESP32-S3
 - Tested hardware: reTerminal Sticky (ESP32-S3R8, SSD1677 panel, GT911 touch)
 
