@@ -1,5 +1,14 @@
 # reTerminal Sticky Playground Registry
 
+> [!WARNING]
+> **Notice of Repository Retirement**
+>
+> The pull-request-based submission workflow and the current submission form backed by this repository will be retired within the next couple of days, and this repository will be permanently shut down (archived).
+>
+> Going forward, please submit all firmware and 3D printable contributions directly through the submission form on the Sticky website ([Firmware](https://www.seeedstudio.com/sticky/playground/firmware/) / [3D Printables](https://www.seeedstudio.com/sticky/playground/3d-printables/)) rather than via pull requests here.
+>
+> All currently open pull requests in this repository will be handled manually by our team, so no resubmission is needed.
+
 Public contribution repository for the reTerminal Sticky Playground. It holds
 two kinds of content, published on two pages of the Sticky website:
 
