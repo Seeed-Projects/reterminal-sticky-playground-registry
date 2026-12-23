@@ -2,18 +2,28 @@
 
 CrossNext adapted for Seeed reTerminal Sticky, with English, Spanish and
 Vietnamese menus. This is a firmware-only community contribution using the
-v2.1.6 release built on CrossNext 2.1.0. It fixes newer SSD2677-screen units
-freezing on the Power off screen after powering off or sleeping, and adds
-multi-user reading profiles, EPUB footnote popups and on-device plugin setup
-guides, alongside BookOrbit sleep/wake sync, inline dictionary lookup popups,
-an integrated App Store (22 apps, 28 games, 54 StarDict dictionaries), SHT40
-climate overlays, Power Off wallpapers, SSD2677 anti-ghosting, and automatic
-display controller detection for both screen revisions.
+v2.2.7 release built on CrossNext. Compared with v2.1.6, it adds Boox-style 3x3
+reading Touch Zones (with Tap Anywhere), a redesigned Sticky Tiempo weather app
+with 24h & Details view and global city search, a Dot clock sleep screen and
+global °C / °F temperature unit, SD UI fonts, per-profile book/app/game hiding,
+Hide Home text, No Touch lock (hold Up + Down), Tilt Page Turn, crisp 1:1
+pixel-grid UI icons, formatted Markdown rendering for plugin READMEs, and
+clearer Vietnamese pixel fonts, alongside the SSD2677 power-off fix, multi-user
+profiles, BookOrbit sync, inline dictionary lookup popups, an integrated App
+Store, SHT40 climate overlays, and automatic display controller detection for
+both screen revisions.
 The source remains in the maintained upstream repository.
 
 ## Features
 
 - Read EPUB, TXT, Markdown and XTC/XTCH books with bookmarks, chapter reuse, 22 pt vector font, dotted line guides, and saved passages.
+- **3x3 Touch Zones (`2.2.4`–`2.2.5`)**: Boox-style 3x3 reading tap grid under Settings > Controls > Touch Zone with presets including *Tap Anywhere (Next)*.
+- **Redesigned Sticky Tiempo (`2.2.4`)**: vector e-ink weather icons, *24H & Details* tab, 5-day min/max range bars, and global Open-Meteo city search with automatic local timezone.
+- **Dot clock & global °C / °F unit (`2.2.0`)**: dot-matrix sleep clock with date, battery, and SHT40 climate readout, plus unified °C / °F setting across the device.
+- **SD UI fonts & per-profile hiding (`2.2.5`)**: use `/fonts/` families for interface menus and hide books, apps, or games per reader profile.
+- **Crisp 1:1 UI icons & formatted plugin guides (`2.2.6`–`2.2.7`)**: native-size vector icons across Home, Quick Settings, Settings, Shelf, and Library, plus formatted Markdown viewer for plugin `README.md` files.
+- **Home text toggle, No Touch lock & Tilt Page Turn (`2.2.0`)**: hide Home labels in Carousel layouts, toggle *No Touch* by holding Up + Down for 1 s, and use LSM6DS3 tilt page turn.
+- **Vietnamese pixel font & reader menu fixes (`2.2.2`–`2.2.3`)**: redrawn Vietnamese diacritics, missing punctuation/arrow glyphs, and SSD1677 swipe-up text menu fix.
 - **SSD2677 power-off fix (`2.1.6`)**: units with the newer screen controller wake normally after Power off or sleep instead of freezing on the Power off screen.
 - **Multi-user profiles**: separate reading progress, settings, stats and app saves per reader, with a profile switcher in Quick Settings and a Netflix-style Power menu.
 - **EPUB footnote popup**: read notes over the current page, with multi-page notes, *Show in book* and *Return*.
@@ -51,12 +61,12 @@ quality and sleep current still need verification.
 
 ## Package origin
 
-- Release: [v2.1.6](https://github.com/loitq07/CrossNext-for-Sticky/releases/tag/v2.1.6).
-- Source reference: `d3699858f33dbe9477893b5b5514e7a54a7d929e`.
-- Build environment: PlatformIO `gh_release_sticky` (module ABI `82fed287`, `119/119` App Store modules published).
-- Binary: `CrossNext-Sticky-v2.1.6-factory.bin`.
-- Size: **6,372,528 bytes**.
-- SHA-256: `43978d44823a60e58ae56fbdb911e6649550af6d661a464925d35347b3262de6`.
+- Release: [v2.2.7](https://github.com/loitq07/CrossNext-for-Sticky/releases/tag/v2.2.7).
+- Source reference: `451d622f579f7a2a0958f1506b05b0393e80ee97`.
+- Build environment: PlatformIO `gh_release_sticky` (module ABI `50fe39f5`, `119/119` App Store modules published).
+- Binary: `CrossNext-Sticky-v2.2.7-factory.bin`.
+- Size: **6,485,072 bytes**.
+- SHA-256: `968873dc463b0ed4412bedf6d774fa56c86dc1d9fbec940959a4619f4446ac2f`.
 - Flash offset: **0x0**; chip family: **ESP32-S3**.
 
 The source license is MIT. The included LICENSE preserves the upstream notice.
@@ -70,24 +80,25 @@ and Seeed Studio's hardware and FreeInk SDK. Loi Tran maintains the Sticky fork.
 The maintainer supplied `assets/preview.jpg`, a real photo of CrossNext running on
 reTerminal Sticky showing the reading shelf with the Vietnamese title "DÁM BỊ GHÉT".
 Prior release `v2.0.5` passed physical hardware checks (reading, touch/buttons, reboot
-with position preserved, USB reconnection, App Store modules & CDS games); `v2.1.6`
-has been compiled cleanly with `gh_release_sticky` (`119/119` ABI modules published)
-and awaits on-device installation verification.
+with position preserved, USB reconnection, App Store modules & CDS games); `v2.2.7`
+has been compiled cleanly with `gh_release_sticky` (`119/119` ABI `50fe39f5` modules
+published) with Touch Zone and Sticky Tiempo UI verified on hardware, while clean
+Web Flasher factory re-install checks for `v2.2.7` remain open.
 
 - Hardware: reTerminal Sticky (ESP32-S3).
-- Target firmware version: v2.1.6 (previous verified hardware baseline: v2.0.5).
-- [ ] Main reading workflow on v2.1.6.
-- [ ] Touch and physical buttons on v2.1.6.
-- [ ] Reboot with reading position preserved on v2.1.6.
-- [ ] USB reconnection on v2.1.6.
-- [ ] Display initialization and detection on screen hardware (v2.1.6).
-- [ ] Power off and sleep, then wake, on an SSD2677 (newer screen) unit (v2.1.6).
-- [ ] App Store native modules, BookOrbit sync & Pocket Play games on v2.1.6.
+- Target firmware version: v2.2.7 (previous verified hardware baseline: v2.0.5).
+- [ ] Main reading workflow on v2.2.7.
+- [ ] Touch and physical buttons on v2.2.7.
+- [ ] Reboot with reading position preserved on v2.2.7.
+- [ ] USB reconnection on v2.2.7.
+- [ ] Display initialization and detection on screen hardware (v2.2.7).
+- [ ] Power off and sleep, then wake, on an SSD2677 (newer screen) unit (v2.2.7).
+- [ ] App Store native modules, BookOrbit sync & Pocket Play games on v2.2.7.
 - [ ] Repeated clean installation of the exact submitted factory image.
 - [ ] Scheduled highlight wake, refresh quality and sleep-current measurement.
 
 The factory release package hash is verified above. The entry is marked experimental
-while physical-device and extended acceptance checks for v2.1.6 remain open.
+while full Web Flasher factory install and extended acceptance checks for v2.2.7 remain open.
 
 ## Support
 

@@ -1,0 +1,11 @@
+# Pip partition table for the 32 MB Sticky (docs/ARCHITECTURE_PLAN.md §3.14).
+# About 3.8 MB at the end stays unallocated for a future recovery app.
+# Name,    Type, SubType,  Offset,    Size
+nvs,       data, nvs,      0x9000,    0x6000
+otadata,   data, ota,      0xF000,    0x2000
+phy_init,  data, phy,      0x11000,   0x1000
+ota_0,     app,  ota_0,    0x20000,   6M
+ota_1,     app,  ota_1,    0x620000,  6M
+assets,    data, littlefs, 0xC20000,  4M
+userdata,  data, littlefs, 0x1020000, 12M
+coredump,  data, coredump, 0x1C20000, 64K

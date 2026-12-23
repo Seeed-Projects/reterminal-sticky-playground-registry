@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "page32",
+  "name": "PagE32",
+  "group": "community",
+  "catalogSection": "community",
+  "category": "ereader",
+  "mode": "flash",
+  "status": "stable",
+  "summary": "A simple E reader where you can show off your books just like you would on a real shelf. Decorate your shelf and fully customize any aspect.",
+  "description": "A simple E reader where you can show off your books just like you would on a real shelf. Decorate your shelf and fully customize any aspect.",
+  "author": {
+    "name": "toastyduckpond"
+  },
+  "origin": {
+    "name": "PagE32",
+    "url": "https://github.com/toastyduckpond?tab=repositories"
+  },
+  "source": {
+    "url": "https://github.com/toastyduckpond?tab=repositories",
+    "license": "MIT"
+  },
+  "support": {
+    "url": "https://github.com/toastyduckpond?tab=repositories"
+  },
+  "compatibility": {
+    "devices": [
+      "reterminal-sticky"
+    ],
+    "notes": "For Seeed Studio reTerminal Sticky with ESP32-S3 and 32MB flash."
+  },
+  "assets": {
+    "preview": "assets/preview.png",
+    "previewAlt": "A simple E reader where you can show off your books just like you would on a real shelf. Decorate your shelf and fully customize any aspect."
+  },
+  "flash": {
+    "versions": [
+      {
+        "version": "0.6.8",
+        "channel": "stable",
+        "manifestPath": "firmware/0.6.8/manifest.json"
+      },
+      {
+        "version": "0.6.4",
+        "channel": "stable",
+        "manifestPath": "firmware/0.6.4/manifest.json"
+      }
+    ],
+    "notes": [
+      {
+        "title": "Device connection",
+        "description": "Connect reTerminal Sticky with a USB data cable and use desktop Chrome or Edge."
+      },
+      {
+        "title": "Installation",
+        "description": "This package is a complete merged Sticky image. Use the erase option when replacing another firmware."
+      }
+    ]
+  }
+}
