@@ -9,7 +9,7 @@
 > once from this page; after that, updates come over Wi-Fi again. Settings, to-dos, notes
 > and books stay.
 
-This community entry publishes HeySticky `1.7.0` for browser-based installation
+This community entry publishes HeySticky `1.9.0` for browser-based installation
 on reTerminal Sticky.
 
 HeySticky is a personal assistant firmware. The e-paper screen is a dashboard:
@@ -26,7 +26,7 @@ Project, full documentation and support:
 ## Package origin
 
 The four files are unchanged from the upstream
-[v1.7.0 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.7.0),
+[v1.9.0 GitHub Release](https://github.com/TaDuy2005/heysticky/releases/tag/v1.9.0),
 built with the ESP32 Arduino core 3.3.12 and distributed under the upstream MIT
 license. The Reader's layout engine comes from
 [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader) (MIT);
@@ -37,7 +37,7 @@ its bundled licences are listed in the upstream `third_party/crosspoint/licenses
 | `bootloader.bin` | `0x0` | `bootloader.bin` | `6ca3000286a37da6936168f9484b54ed51b24a8c2ea8b3ffb3a77e9bb8dba645` |
 | `partition-table.bin` | `0x8000` | `partition-table.bin` | `8b6f55e8a9bb2413792a7383f5c0b93aa197c0af6c2ec3f6d2d4edba1e02a23e` |
 | `boot_app0.bin` | `0xe000` | `boot_app0.bin` | `f94c5d786a7a8fab06ac5d10e33bf37711a6697636dc037559ea19cc410a17f0` |
-| `heysticky.bin` | `0x10000` | `heysticky.bin` | `99a2f79c2aa71894950f689147232cf6bc42deb76beb7c7f988c8432e47973fd` |
+| `heysticky.bin` | `0x10000` | `heysticky.bin` | `3125f95fffd4c3a6994656f875f386f9cae694583ff9f7494d33489d925497e0` |
 
 The partition table uses the 32 MB flash with two 8 MB OTA slots, both below
 16 MB, so later versions install over Wi-Fi from **Settings › Software Update**
@@ -52,7 +52,17 @@ table, matching the re-packed upstream
 ## Features
 
 - **Home:** greeting, clock (built-in RTC, 12-hour AM / PM), weather, indoor
-  temperature and humidity, today's to-do count.
+  temperature and humidity, today's to-do count. The **Homepage** app
+  picks one of 4 layouts: Original, Desk Almanac, Paper Sticky (with its own
+  art) and Split-Flap & Stamp.
+- **Choose your apps:** turn off the ones you don't use (Reader, AI Usage,
+  Bambu Lab, Poster) under **Settings › Apps** or during Get started. Their
+  data stays, and updates keep your choice.
+- **Poster:** put a to-do on one of 26 wallpapers (Everyday, Christmas, Lunar
+  New Year, 3D Printing) as a reminder. Open the to-do, tap **Wallpaper**, pick
+  one and tap **Show on Poster**. The Poster page sits left of Home, shows the
+  to-do and its deadline, turns with the Sticky and stays up in deep sleep; a
+  short press of the top button wakes it.
 - **To-do & Focus:** Day (8-hour timeline with live `now` marker and a flat Day
   list view), Week (seven-day overview), and All (collapsible groups) with
   deadlines. Start Pomodoro, Timer, or Countdown focus sessions from any task,
@@ -88,8 +98,9 @@ table, matching the re-packed upstream
   GitHub issue or email. A crash or freeze restarts the Sticky and is logged to
   `/logs/crash.txt`; the report carries the last crash and memory figures
   (numbers and codes only), and the phone page can download the log.
-- **Get started:** a new Sticky walks you through language, Wi-Fi, name and
-  city, with a mascot that waves while it listens and thinks while the AI works.
+- **Get started:** a new Sticky walks you through language, apps, Wi-Fi,
+  name and city (large cities are suggested from the first letter), with a
+  mascot that waves while it listens and thinks while the AI works.
 - **Sleep** with a live clock, shutdown with UP + DOWN, English / Tiếng Việt.
 
 ## Controls on reTerminal Sticky
@@ -100,12 +111,14 @@ table, matching the re-packed upstream
 | Apps | Swipe up from the bottom edge |
 | Back | DOWN, or swipe left-to-right (stops at an app's first screen; swipe up for Apps) |
 | Next / previous page | Swipe up / down |
-| Apps page 2 | On Apps, swipe right-to-left or press UP |
+| Apps page 2 (with 7 or 8 apps on) | On Apps, swipe right-to-left or press UP |
 | Claude / Codex / Gemini page (AI Usage) | Swipe right-to-left or up / down, or DOWN / UP |
 | Turn a book page | Tap the right / left third, swipe up / down, or DOWN / UP |
 | Reader menu | Tap the middle of the page |
 | Tick / open a to-do | Tap its box / tap its title |
 | Day list / Day timeline (To-do) | On Day, swipe right-to-left for the flat list; swipe left-to-right or press DOWN to return |
+| Put a to-do on the Poster | Open it, tap Wallpaper, pick one, then Show on Poster |
+| Poster | On Home, swipe left-to-right (right-to-left back to Home) |
 | Talk to AI | Hold the top button while you speak, then let go |
 | Turn off | Hold UP + DOWN together for 3 s |
 | Turn on | Hold the top button for 2 s |
@@ -114,8 +127,8 @@ table, matching the re-packed upstream
 
 1. Install the firmware. A FAT32 microSD card is optional: books need one;
    to-dos and notes can stay on the Sticky.
-2. A new Sticky opens **Get started**. Pick English or Tiếng Việt, then scan
-   the QR code to join the Sticky's hotspot.
+2. A new Sticky opens **Get started**. Pick English or Tiếng Việt, choose your
+   apps, then scan the QR code to join the Sticky's hotspot.
 3. The phone page opens by itself (or open `192.168.4.1`) and walks you through
    your Wi-Fi, then your name and city. Tap **Done** and the hotspot turns off.
    To come back later, open **Settings › Web setup** on the Sticky.
@@ -141,9 +154,9 @@ the helper's certificate on your local network.
 | | |
 |---|---|
 | Device | reTerminal Sticky (ESP32-S3R8, 8 MB PSRAM, 32 MB flash, 3.97" e-paper, GT911 touch) |
-| Firmware | HeySticky 1.7.0 |
-| Installation | esptool, the four files above at their offsets |
-| Result | See the pull request |
+| Firmware | HeySticky 1.9.0 |
+| Installation | USB, and the Wi-Fi update |
+| Result | Passed |
 
 Upstream device tests for v1.0.0 – v1.4.0 (first boot, Home, To-do, Notes,
 Reader, languages, sleep and power, over-the-air update, AI voice, phone pages,
